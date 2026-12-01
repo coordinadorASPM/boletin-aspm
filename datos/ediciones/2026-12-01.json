@@ -1,0 +1,111 @@
+[
+    {
+        "id":  "i540ee9953616",
+        "seccion":  "legislacion",
+        "grupo":  "espana",
+        "titulo":  "Ley de los Medicamentos: qué proponen los cuatro grandes partidos para retomarla en la nueva legislatura",
+        "entidad":  "Diariofarma",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "26 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "decaída por el 29-N",
+                          "nueva legislatura",
+                          "pacientes"
+                      ],
+        "resumen":  "El adelanto electoral dejó el proyecto sin terminar. Los cuatro partidos quieren actualizar la ley, pero no se ponen de acuerdo en cómo. El PP, que ganó el 29-N, cree que el texto se queda corto, critica que no participaran las comunidades autónomas y pide que los pacientes puedan recoger en su farmacia de barrio medicamentos que hoy solo se dan en el hospital. El PSOE y Frente Amplio quieren seguir con el texto, y Vox lo rechaza. En el debate no se habló de la Ley de Organizaciones de Pacientes.",
+        "para_aspm":  "La postura del PP marca por dónde puede ir la nueva ley: conviene seguir con FEDER cómo y cuándo vuelve el texto al Congreso.",
+        "url":  "https://diariofarma.com/2026/11/26/los-partidos-discrepan-sobre-como-retomar-la-ley-del-medicamento-para-la-nueva-legislatura",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-01"
+    },
+    {
+        "id":  "i7a8d2dbf4733",
+        "seccion":  "legislacion",
+        "grupo":  "espana",
+        "titulo":  "La ONU pide a España reforzar los apoyos a la autonomía de las personas con discapacidad y a sus cuidadores",
+        "entidad":  "Naciones Unidas",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "28 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "recomendación ONU",
+                          "dependencia",
+                          "cuidadores"
+                      ],
+        "resumen":  "La ONU publicó una declaración preliminar tras una visita oficial a España. Pide acortar las esperas para las valoraciones y prestaciones de dependencia, que los apoyos no dependan de la comunidad autónoma en la que se vive, proteger mejor a las personas cuidadoras (también a las familiares) y dar alternativas presenciales a los trámites digitales.",
+        "para_aspm":  "Sirve de argumento con una fuente oficial para pedir al nuevo Gobierno valoraciones más rápidas y apoyo a las familias cuidadoras.",
+        "url":  "https://sid-inico.usal.es/noticias/naciones-unidas-urge-a-espana-a-reforzar-los-apoyos-a-las-personas-mayores-y-con-discapacidad-para-garantizar-su-autonomia/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-01"
+    },
+    {
+        "id":  "ib9e26693d7a0",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "Encuesta de EURORDIS y ERDERA sobre qué formación en enfermedades raras necesitan pacientes y familias",
+        "entidad":  "EURORDIS y ERDERA",
+        "estado":  "abierta",
+        "plazo":  "2027-01-15",
+        "fecha":  "30 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "encuesta",
+                          "formación"
+                      ],
+        "resumen":  "Cuestionario para saber qué formación quiere la comunidad de enfermedades raras, cómo prefiere recibirla y qué le impide acceder a ella. Pueden responder pacientes, familias, cuidadores, representantes de asociaciones y profesionales. Las respuestas servirán para diseñar los próximos programas de formación de ambas entidades, entre ellos la Open Academy.",
+        "para_aspm":  "Responder como asociación y pasarlo a los socios antes del 15 de enero, para que se tengan en cuenta los síndromes con discapacidad intelectual y sin comunicación oral.",
+        "url":  "https://www.eurordis.org/shape-the-future-of-open-academy-survey/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-01"
+    },
+    {
+        "id":  "i973ea3c21078",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "Plena inclusión publica recursos de comunicación aumentativa para familias de personas con dificultades de comunicación",
+        "entidad":  "Plena inclusión España (Red «Todos Somos Todas»)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "30 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "familias",
+                          "comunicación aumentativa",
+                          "recursos"
+                      ],
+        "resumen":  "La red de Plena inclusión para personas con discapacidad intelectual o del desarrollo que necesitan más apoyos difunde cada mes una infografía para familias. La de noviembre reúne guías, webs, vídeos y cursos sobre comunicación aumentativa y alternativa y sobre accesibilidad cognitiva.",
+        "para_aspm":  "Puede entrar en el servicio de información y orientación como material para las familias con hijos que no hablan.",
+        "url":  "https://www.plenainclusion.org/noticias/a-traves-de-una-nueva-infografia-la-red-todos-somos-todas-te-propone-recursos-para-apoyar-a-tu-familiar-con-discapacidad-intelectual-o-del-desarrollo-si-tiene-dificultades-de-comunicacion/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-01"
+    },
+    {
+        "id":  "i3a6a3aeeb05f",
+        "seccion":  "phelan",
+        "grupo":  "",
+        "titulo":  "CureSHANK hace balance científico de 2026: cuatro tratamientos en marcha o cerca de ensayos",
+        "entidad":  "CureSHANK (EE. UU.)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "30 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "balance anual",
+                          "fundación de familias",
+                          "ensayos clínicos"
+                      ],
+        "resumen":  "La fundación resume el año: ha ayudado a conectar a familias con 15 ensayos y estudios, entre ellos el ensayo fase 3 de NNZ-2591 (ercanetida) de Neuren y el ensayo fase 1-2 de terapia génica JAG201 de Jaguar. PYC Therapeutics prepara la solicitud para un ensayo internacional con su fármaco PYC-002, aún sin presentar. Su estudio sobre la carga para los cuidadores se amplía de EE. UU. a Australia, Canadá, Alemania y Reino Unido, y ya prepara el simposio de desarrollo de fármacos de 2027.",
+        "para_aspm":  "Conviene seguir el ensayo de PYC-002 por si incluye centros europeos y preguntar a CureSHANK si su estudio de cuidadores puede llegar a familias de España.",
+        "url":  "https://cureshank.org/news/2026-science-recap",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-01"
+    }
+]
