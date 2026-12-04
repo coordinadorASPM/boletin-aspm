@@ -1,0 +1,218 @@
+[
+    {
+        "id":  "ibf17f14a377f",
+        "seccion":  "legislacion",
+        "grupo":  "ue",
+        "titulo":  "El Pleno del Parlamento Europeo debatirá el 14 de diciembre el informe que pide un reglamento europeo de enfermedades raras",
+        "entidad":  "Parlamento Europeo (comisión SANT)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Debate en Pleno: 14 de diciembre de 2026 (votación por confirmar)",
+        "importe":  null,
+        "etiquetas":  [
+                          "en tramitación",
+                          "enfermedades raras"
+                      ],
+        "resumen":  "La comisión de Salud del Parlamento Europeo ha cerrado el informe que pide a la Comisión un reglamento de enfermedades raras, en lugar de la coordinación voluntaria actual. Propone que, antes de 2030, cada país garantice el diagnóstico en un año desde la primera consulta, además de una hoja de ruta europea de diagnóstico genético y cribado neonatal, una tarjeta europea del paciente y una junta de coordinación permanente.",
+        "para_aspm":  "Seguir el debate del 14 de diciembre y sumarse a lo que difundan EURORDIS y FEDER; el diagnóstico en un año encaja con el retraso diagnóstico del Phelan-McDermid.",
+        "url":  "https://diariofarma.com/2026/12/02/la-eurocamara-pide-un-reglamento-europeo-para-enfermedades-raras-con-diagnostico-en-un-ano",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "ib8acad33363b",
+        "seccion":  "legislacion",
+        "grupo":  "ue",
+        "titulo":  "La reforma farmacéutica europea se publica en el Diario Oficial y entra en vigor; se aplicará en general desde diciembre de 2028",
+        "entidad":  "Comisión Europea, Parlamento Europeo y Consejo de la UE",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Publicada a primeros de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "publicado",
+                          "medicamentos huérfanos"
+                      ],
+        "resumen":  "El nuevo reglamento y la nueva directiva de medicamentos ya están publicados y abren la fase de aplicación. Sustituyen la normativa anterior de medicamentos huérfanos y fijan su exclusividad comercial en 4, 9 u 11 años según el caso. Se aplicarán en general en diciembre de 2028; algunas medidas empiezan antes.",
+        "para_aspm":  "Para tener en cuenta en el acceso futuro a terapias huérfanas; de momento no hay que hacer nada.",
+        "url":  "https://diariofarma.com/2026/12/03/bruselas-celebra-la-publicacion-de-la-reforma-farmaceutica-y-abre-la-etapa-de-aplicacion",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "if953da6b4d78",
+        "seccion":  "legislacion",
+        "grupo":  "espana",
+        "titulo":  "Calendario tras el 29-N: las Cortes se constituyen el 23 de diciembre y la investidura no llegará antes de la segunda quincena de enero",
+        "entidad":  "Cortes Generales",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Sesión constitutiva: 23 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "en tramitación",
+                          "nueva legislatura",
+                          "Gobierno en funciones"
+                      ],
+        "resumen":  "El escrutinio termina el 7 de diciembre y los resultados se proclaman el 8. El Congreso y el Senado se constituyen el 23 de diciembre; los grupos parlamentarios y la ronda de consultas pasan a enero, y el nuevo Gobierno no tomaría posesión antes de finales de enero o primeros de febrero. Hasta entonces no se pueden retomar las leyes que decayeron, como la de Medicamentos o la de Organizaciones de Pacientes.",
+        "para_aspm":  "Planificar la incidencia (con FEDER o el CERMI) ante los nuevos ministerios de Sanidad y Derechos Sociales para febrero de 2027.",
+        "url":  "https://rtvc.es/del-escrutinio-a-la-investidura-las-fechas-clave-tras-las-elecciones-30-noviembre-2026/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "i4f8feb95d11d",
+        "seccion":  "legislacion",
+        "grupo":  "autonomica",
+        "titulo":  "Cataluña aprueba la primera ley autonómica de atención paliativa pediátrica integral",
+        "entidad":  "Parlamento de Cataluña",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Aprobada en el Pleno el 2 de diciembre de 2026; pendiente de publicación en el DOGC",
+        "importe":  null,
+        "etiquetas":  [
+                          "aprobada, pendiente de publicación",
+                          "cuidados paliativos pediátricos",
+                          "familias"
+                      ],
+        "resumen":  "El Parlamento catalán aprobó sin votos en contra una ley que reconoce el derecho a cuidados paliativos desde el diagnóstico a menores con enfermedades que amenazan o limitan la vida, o con cronicidad compleja. Incluye atención en el domicilio y apoyo a hermanos y familias, y cubre también a adultos con enfermedades de inicio en la infancia.",
+        "para_aspm":  "Puede servir de referencia para pedir lo mismo en otras comunidades y una ley estatal, también para la transición a la edad adulta.",
+        "url":  "https://diariofarma.com/2026/12/02/cataluna-aprueba-la-primera-ley-especifica-de-cuidados-paliativos-pediatricos-en-espana",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "i925acd5af0b7",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "FEDER pide en el Día de la Discapacidad una atención equitativa para las personas con enfermedades raras",
+        "entidad":  "FEDER",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "3 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "incidencia",
+                          "valoración de discapacidad",
+                          "3 de diciembre"
+                      ],
+        "resumen":  "FEDER pide valoraciones de discapacidad más rápidas, menos diferencias entre comunidades en los apoyos y una inteligencia artificial accesible, en línea con el manifiesto del CERMI. Seguirá trabajando en la formación de quienes hacen las valoraciones y en la evaluación del nuevo baremo.",
+        "para_aspm":  "Enviar a FEDER casos de familias con retrasos o problemas con el nuevo baremo, para que los use en su incidencia.",
+        "url":  "https://www.enfermedades-raras.org/actualidad/noticias/feder-reivindica-una-atencion-equitativa-la-discapacidad-para-las-personas-con-enfermedades-raras",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "ib1f6f4664ac0",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "EURORDIS abre el concurso de fotografía Photo Award 2027 sobre enfermedades raras",
+        "entidad":  "EURORDIS",
+        "estado":  null,
+        "plazo":  "2027-01-22 (17:00): envío de fotografías",
+        "fecha":  "Votación desde el 1 de febrero; fallo el 15 de febrero de 2027",
+        "importe":  null,
+        "etiquetas":  [
+                          "campaña",
+                          "visibilidad",
+                          "Día Mundial EERR"
+                      ],
+        "resumen":  "Concurso internacional de fotografía para dar visibilidad a las personas que conviven con una enfermedad rara. Pueden participar mayores de 18 años de cualquier país, con permiso de las personas que salgan en la foto. Los ganadores se anuncian en la gala de los premios Black Pearl.",
+        "para_aspm":  "La gerente de comunicación puede animar a los socios a presentar fotos y dar visibilidad al Phelan-McDermid de cara al Día Mundial de las Enfermedades Raras.",
+        "url":  "https://www.enfermedades-raras.org/actualidad/noticias/eurordis-abre-el-plazo-de-presentacion-de-fotografias-para-los-photo-award-2027",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "ia96a946bc3e4",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "TRAGSA convoca 17 empleos públicos para personas con discapacidad intelectual",
+        "entidad":  "Plena inclusión y Grupo TRAGSA",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Inscripción hasta el 11 de diciembre de 2026; pruebas de febrero a abril de 2027",
+        "importe":  null,
+        "etiquetas":  [
+                          "empleo",
+                          "discapacidad intelectual",
+                          "concurso-oposición"
+                      ],
+        "resumen":  "La empresa pública TRAGSA convoca por concurso-oposición 17 plazas reservadas a personas con discapacidad intelectual (ordenanza, administrativo, oficial de oficios, almacenero y peón). La convocatoria está en la web de TRAGSA y en el Punto de Acceso General.",
+        "para_aspm":  "Difundirlo a las familias con hijos adultos a través del servicio de información y orientación.",
+        "url":  "https://www.plenainclusion.org/noticias/abierta-la-inscripcion-para-17-empleos-publicos-dirigidos-a-personas-con-discapacidad-intelectual/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "i2023044ae605",
+        "seccion":  "sociedades",
+        "grupo":  "",
+        "titulo":  "Webinar de la SENEP sobre leucodistrofias tratables (16 de diciembre)",
+        "entidad":  "SENEP",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "16 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "formación",
+                          "neuropediatría",
+                          "enfermedades genéticas"
+                      ],
+        "resumen":  "La Sociedad Española de Neurología Pediátrica incluye en su agenda de diciembre un webinar sobre leucodistrofias tratables, enfermedades neurológicas de origen genético, y un curso de neuropediatría a partir de casos clínicos el 10 de diciembre.",
+        "para_aspm":  null,
+        "url":  "https://www.senep.es/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "i9c58c2e1d492",
+        "seccion":  "phelan",
+        "grupo":  "",
+        "titulo":  "Boletín de diciembre de CureSHANK: campaña de fin de año en la que cada donación cuenta doble",
+        "entidad":  "CureSHANK (EE. UU.)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "30 de noviembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "campaña de donaciones",
+                          "boletín de entidad"
+                      ],
+        "resumen":  "CureSHANK cierra el año con un boletín de agradecimiento a familias, investigadores y empresas y lanza la campaña «2X Your Impact», en la que un donante iguala cada aportación. Recoge también testimonios de familias, su tienda solidaria y recursos para investigadores.",
+        "para_aspm":  "La idea de que un patrocinador iguale cada donación de diciembre puede servir para una campaña de fin de año de la ASPM.",
+        "url":  "https://www.cureshank.org/news/cureshank-community-news-december-2026",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    },
+    {
+        "id":  "ie5e7538f323c",
+        "seccion":  "investigacion",
+        "grupo":  "",
+        "titulo":  "En ratones, dormir mal hace más fácil la agresividad, también en ratones con menos Shank3",
+        "entidad":  "bioRxiv (preprint)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "3 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "estudio en ratones",
+                          "preprint sin revisar"
+                      ],
+        "resumen":  "En ratones, interrumpir el sueño de forma repetida debilita una vía cerebral de serotonina que normalmente frena la agresividad. Los ratones con una sola copia de Shank3, que ya duermen mal, se muestran más agresivos y tienen cambios cerebrales parecidos; activar esa vía en el laboratorio reduce la agresividad. Es investigación básica, aún sin revisión de otros científicos, y no supone ningún tratamiento para personas.",
+        "para_aspm":  "Refuerza el mensaje para las familias de que tratar los problemas de sueño puede influir también en la conducta.",
+        "url":  "https://doi.org/10.64898/2026.12.02.770870",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-04"
+    }
+]
