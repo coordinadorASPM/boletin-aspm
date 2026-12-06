@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-04 09:36",
+    "actualizado":  "2026-12-06 07:30",
     "ediciones":  [
+                      "2026-12-05",
                       "2026-12-04",
                       "2026-12-03",
                       "2026-12-02",
@@ -6307,6 +6308,49 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-04"
+                  },
+                  {
+                      "id":  "ia7e1c33a6dc2",
+                      "seccion":  "legislacion",
+                      "grupo":  "autonomica",
+                      "titulo":  "Arranca en Cataluña la fase piloto de la Red Únicas para compartir datos clínicos de enfermedades raras pediátricas",
+                      "entidad":  "Ministerio de Sanidad y hospitales de Cataluña (Diariofarma)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "4 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "datos clínicos",
+                                        "pediatría"
+                                    ],
+                      "resumen":  "Tres hospitales catalanes de referencia han empezado la fase piloto del proyecto Únicas, una red impulsada por el Ministerio de Sanidad para que los hospitales compartan la información clínica de niños con enfermedades raras. El objetivo es que el conocimiento sobre casos muy poco frecuentes no se quede en un solo centro.",
+                      "para_aspm":  "Conviene seguir cuándo se extiende a la Comunitat Valenciana y a otras comunidades, y si prevé participación de asociaciones de pacientes.",
+                      "url":  "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-05"
+                  },
+                  {
+                      "id":  "i80164e7fc159",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "Entregados los XII Premios Somos Pacientes: ocho proyectos y dos trayectorias del movimiento asociativo",
+                      "entidad":  "Somos Pacientes y Fundación Farmaindustria",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Gala en Madrid, principios de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "premios",
+                                        "asociaciones de pacientes"
+                                    ],
+                      "resumen":  "Los XII Premios Somos Pacientes reconocieron en Madrid ocho proyectos de asociaciones de pacientes y dos trayectorias, una de ellas vinculada a FEDER.",
+                      "para_aspm":  "Los proyectos premiados sirven de referencia para preparar la candidatura de la próxima edición (suele abrir en julio).",
+                      "url":  "https://diariofarma.com/2026/12/02/ocho-proyectos-y-dos-trayectorias-reciben-los-xii-premios-somos-pacientes-en-madrid",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-05"
                   }
               ]
 };
