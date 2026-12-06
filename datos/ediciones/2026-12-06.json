@@ -1,0 +1,45 @@
+[
+    {
+        "id":  "i1391761405df",
+        "seccion":  "legislacion",
+        "grupo":  "ue",
+        "titulo":  "La comisión de salud del Parlamento Europeo aprueba simplificar las normas de productos sanitarios y diagnóstico in vitro, con un trato propio para los dispositivos «huérfanos»",
+        "entidad":  "Parlamento Europeo (comisión SANT)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Publicado el 04-12-2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "en tramitación",
+                          "diagnóstico in vitro",
+                          "dispositivos huérfanos"
+                      ],
+        "resumen":  "La comisión SANT aprobó su informe (28 votos a favor, 3 en contra y 6 abstenciones). Define como «huérfanos» los dispositivos para usos que afectan a menos de 12.000 personas al año en la UE, con prioridad, tasas más bajas y un certificado inicial con menos evidencia clínica; también simplifica la evaluación de las pruebas de diagnóstico in vitro y obliga a avisar con seis meses si va a faltar un producto. Faltan el pleno y la negociación con el Consejo.",
+        "para_aspm":  "Para seguir: puede influir en que haya pruebas diagnósticas y dispositivos para enfermedades raras en el mercado europeo.",
+        "url":  "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-06"
+    },
+    {
+        "id":  "id8e3f8e078b8",
+        "seccion":  "sector",
+        "grupo":  "asociaciones",
+        "titulo":  "La asociación CDKL5 convoca una nueva beca de investigación de 20.000 euros para 2027",
+        "entidad":  "Asociación de Afectados CDKL5 (vía FEDER)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "Publicado el 04-12-2026; solicitudes hasta el 03-05-2027",
+        "importe":  "20.000 €",
+        "etiquetas":  [
+                          "financiar investigación",
+                          "encefalopatía genética"
+                      ],
+        "resumen":  "Esta asociación de una encefalopatía genética del neurodesarrollo vuelve a financiar con fondos propios una beca para personal investigador predoctoral o posdoctoral de universidades, hospitales y centros de investigación españoles. Las solicitudes se pueden presentar hasta el 3 de mayo de 2027.",
+        "para_aspm":  "Es un modelo cercano si la asociación quiere lanzar su propia beca de investigación sobre Phelan-McDermid o SHANK3.",
+        "url":  "https://www.enfermedades-raras.org/movimiento-asociativo/actualidad-asociativa/la-asociacion-de-afectados-cdkl5-convoca-una-nueva-beca-de-investigacion-de-20000-euros-para-impulsar-el-conocimiento-del-sindrome-por-deficiencia-de-cdkl5",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-06"
+    }
+]
