@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-06 17:32",
+    "actualizado":  "2026-12-07 17:32",
     "ediciones":  [
+                      "2026-12-07",
                       "2026-12-06",
                       "2026-12-05",
                       "2026-12-04",
@@ -6395,6 +6396,116 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-06"
+                  },
+                  {
+                      "id":  "ibdd355773146",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "Plena inclusión recibe un premio internacional Zero Project 2027 por «Mi Casa», un proyecto para dejar las residencias y vivir en la comunidad",
+                      "entidad":  "Plena inclusión España",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "2026-12-07 (anuncio); entrega el 11-feb-2027 en Viena",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "vida independiente",
+                                        "grandes necesidades de apoyo",
+                                        "premio internacional"
+                                    ],
+                      "resumen":  "Los premios Zero Project reconocen iniciativas que ayudan a aplicar la Convención de la ONU sobre los Derechos de las Personas con Discapacidad. El proyecto «Mi Casa: una vida en comunidad» ayuda a personas con discapacidad intelectual o del desarrollo y grandes necesidades de apoyo a dejar las plazas residenciales y vivir en pisos de barrios y pueblos. Desde 2022 hasta mediados de 2026 ha llegado a 513 personas, en 116 viviendas de 12 comunidades autónomas.",
+                      "para_aspm":  "Es un buen ejemplo al que remitir a las familias preocupadas por la vida adulta de sus hijos e hijas con PMS, y sirve para pedir apoyos de vivienda en la comunidad.",
+                      "url":  "https://www.plenainclusion.org/noticias/plena-inclusion-espana-galardonada-con-uno-de-los-premios-internacionales-zero-project-2027-por-su-proyecto-mi-casa-una-vida-en-comunidad/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-07"
+                  },
+                  {
+                      "id":  "if92e38fdc55a",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "La Plataforma del Tercer Sector analiza en su asamblea el nuevo escenario tras el 29-N y aprueba su plan de trabajo para 2027",
+                      "entidad":  "Plataforma del Tercer Sector",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "2026-12-01",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia política",
+                                        "diálogo civil",
+                                        "plan 2027"
+                                    ],
+                      "resumen":  "La última asamblea general del año de la Plataforma del Tercer Sector analizó el nuevo escenario político después de las elecciones generales e insistió en la cohesión y el diálogo civil con el nuevo Gobierno. Se presentó un estudio sobre el marco jurídico, el diálogo civil y la cohesión territorial del sector, y se aprobaron el presupuesto y las líneas del plan de trabajo para 2027.",
+                      "para_aspm":  "Conviene seguir qué prioridades lleva el tercer sector al nuevo Gobierno, porque marcarán la financiación y la interlocución de las entidades en 2027.",
+                      "url":  "https://www.plataformatercersector.es/la-plataforma-del-tercer-sector-analiza-el-nuevo-escenario-politico-y-refuerza-su-cohesion-en-la-ultima-asamblea-general-del-ano/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-07"
+                  },
+                  {
+                      "id":  "i2ff7e01916ec",
+                      "seccion":  "legislacion",
+                      "grupo":  "autonomica",
+                      "titulo":  "Cataluña aprueba el Decreto ley 7/2026 para agilizar las valoraciones de discapacidad y dependencia, con prioridad para los menores",
+                      "entidad":  "Generalitat de Catalunya (DOGC)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "DOGC del 2 de diciembre de 2026; en vigor desde el día siguiente",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "publicado",
+                                        "discapacidad",
+                                        "dependencia"
+                                    ],
+                      "resumen":  "El decreto ley acelera el reconocimiento del grado de discapacidad y de la dependencia en Cataluña: los menores y las personas con esperanza de vida limitada se tramitan con prioridad, los dictámenes podrán hacerse sin visita presencial cuando la documentación baste y la Administración consultará la historia clínica compartida en lugar de pedir más papeles. También extingue antes del 30 de junio de 2027 las prestaciones periódicas del Programa de ayudas de atención social a personas con discapacidad.",
+                      "para_aspm":  "Avisar a las familias socias de Cataluña: las solicitudes de menores van primero, puede no hacer falta cita presencial y las ayudas periódicas de ese programa se acaban antes del 30 de junio de 2027.",
+                      "url":  "https://www.icab.es/es/actualidad/noticias/noticia/Decreto-Ley-7-2026-de-1-de-diciembre-de-medidas-urgentes-en-el-ambito-de-la-discapacidad-y-de-la-dependencia/",
+                      "url_bases":  "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060703",
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-07"
+                  },
+                  {
+                      "id":  "i9acd9a958516",
+                      "seccion":  "sociedades",
+                      "grupo":  "",
+                      "titulo":  "La AEGH ofrece dos becas para presentar casos sin diagnóstico en el European Undiagnosed Hackathon 2027",
+                      "entidad":  "Asociación Española de Genética Humana (AEGH)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Hackathon el 11 de junio de 2027 en Rotterdam, la víspera del congreso de la ESHG; casos hasta el 1 de enero de 2027",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "genética clínica",
+                                        "enfermedades sin diagnóstico",
+                                        "formación"
+                                    ],
+                      "resumen":  "La AEGH abre dos becas de viaje y estancia para socios jóvenes cuyo caso sea aceptado en el European Undiagnosed Hackathon, donde equipos europeos de genetistas trabajan juntos para resolver casos de pacientes sin diagnóstico genético.",
+                      "para_aspm":  "Puede servir para animar a los servicios de genética que atienden a familias con sospecha de PMS sin confirmar a presentar casos complejos.",
+                      "url":  "https://aegh.org/convocatoria-extraordinaria-de-becas-aegh-para-european-undiagnosed-hackathon-2027/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-07"
+                  },
+                  {
+                      "id":  "ie0df9e337526",
+                      "seccion":  "subvenciones",
+                      "grupo":  "privada",
+                      "titulo":  "XXII Premios Fundación Randstad por la inclusión de las personas con discapacidad (prevista)",
+                      "entidad":  "Fundación Randstad",
+                      "estado":  "proxima",
+                      "plazo":  null,
+                      "fecha":  "Suele abrir a mediados de enero, según la edición 2026 (del 13 de enero al 6 de marzo de 2026)",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "premio",
+                                        "inclusión",
+                                        "discapacidad"
+                                    ],
+                      "resumen":  "Premios anuales con varias categorías; una de ellas reconoce la mejor iniciativa de inclusión en entidades sociales, universidades y administraciones públicas. La edición 2026 añadió una categoría de accesibilidad. La dotación no aparece en las notas de prensa: hay que verla en las bases cuando se publiquen.",
+                      "para_aspm":  "Están muy orientados a la inclusión laboral: solo conviene presentarse si la ASPM tiene alguna iniciativa de inclusión o accesibilidad que contar; ir mirando las bases cuando salgan a mediados de enero.",
+                      "url":  "https://dghqs88jwcgws.cloudfront.net/wp-content/uploads/2026/01/np_convocatoria_xxi_premios_fundacion_randstad_2026.pdf",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-07"
                   }
               ]
 };
