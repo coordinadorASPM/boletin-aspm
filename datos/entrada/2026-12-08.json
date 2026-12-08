@@ -1,0 +1,125 @@
+{
+    "items":  [
+                  {
+                      "seccion":  "subvenciones",
+                      "grupo":  "publica_estatal",
+                      "titulo":  "IMSERSO: proyectos de innovación o experimentación social para personas mayores en dependencia y personas con discapacidad (FSE+)",
+                      "entidad":  "Instituto de Mayores y Servicios Sociales (IMSERSO), Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+                      "estado":  "abierta",
+                      "plazo":  "2026-12-21",
+                      "fecha":  "Resolución de 30-oct-2026, BOE 21-nov-2026; plazo de un mes desde el día siguiente a la publicación (21-dic-2026 según el cómputo de fecha a fecha; confirmar en la sede del IMSERSO)",
+                      "importe":  "11.178.793 € en total; 2.000.000 € para proyectos de discapacidad de entidades del tercer sector; de 350.000 € a 750.000 € por proyecto, con un 95 % pagado por el FSE+",
+                      "etiquetas":  [
+                                        "discapacidad",
+                                        "innovación social",
+                                        "FSE+"
+                                    ],
+                      "resumen":  "Selecciona proyectos de innovación o experimentación social, de hasta 24 meses, que mejoren el acceso a cuidados y apoyos personalizados en la comunidad para personas con discapacidad o personas mayores dependientes. Exige medir el impacto con un grupo de control. El FSE+ reembolsa el 95 % del gasto elegible.",
+                      "para_aspm":  "Es difícil que la ASPM la pida sola: el proyecto mínimo es de 350.000 €, hay que adelantar todo el gasto, tener ingresos de al menos el 10 % del coste y contar con una administración pública como socia. Tendría sentido como socia de un proyecto conjunto con una federación como FEDER o Plena Inclusión. No encaja con el marketplace.",
+                      "url":  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24492",
+                      "url_bases":  "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24492.pdf",
+                      "requisitos":  {
+                                         "beneficiarios":  "A) Entidades del tercer sector de acción social de ámbito estatal (Ley 43/2015) o empresas de economía social (Ley 5/2011), solas o agrupadas. B) Entes locales.",
+                                         "requisitos_entidad":  "Ser de ámbito estatal; estar inscrita en el registro que corresponda si es obligatorio; tener ingresos del ejercicio anterior superiores a la décima parte del coste total del proyecto y comprometer la cofinanciación; ejecutar el proyecto junto con una administración pública, con carta de compromiso; no estar en prohibiciones ni tener deudas con Hacienda o la Seguridad Social. No exige antigüedad mínima.",
+                                         "ambito_territorial":  "Estatal",
+                                         "actividades_financiables":  "Proyectos de innovación o experimentación social con enfoque comunitario y de proximidad: acceso a servicios, cuidados y apoyos personalizados para que las personas con discapacidad o las personas mayores dependientes sigan viviendo en su domicilio, incluida la coordinación sociosanitaria. La experimentación exige evaluar con un escenario contrafactual. Se admiten proyectos que atiendan a los dos colectivos.",
+                                         "gastos_subvencionables":  "Según la Orden TES/106/2024: costes directos de personal, más un 15 % a tanto alzado de costes indirectos o un 40 % para el resto de costes. Subcontratación de hasta el 70 %. Es elegible el gasto desde 4 meses antes de la notificación del DECA hasta 2 meses después de terminar la ejecución, y nunca después del 31-dic-2029.",
+                                         "importe_max":  "750.000 € de presupuesto por proyecto (mínimo 350.000 €); no se selecciona por menos del 50 % de lo solicitado",
+                                         "cofinanciacion":  "El FSE+ pone el 95 % y la entidad el 5 %. Funciona por reembolso: la entidad adelanta el 100 % del gasto y pide el reembolso entre abril y diciembre de cada año.",
+                                         "criterios_valoracion":  "Hay 25 criterios de elegibilidad obligatorios (anexo I). Se puntúa sobre 100 (anexo II): relevancia 25, plan de trabajo y contenido técnico 30, impacto 25, capacidad de gestión 20. Hacen falta 50 puntos en total y al menos el 30 % de cada bloque.",
+                                         "documentacion":  "Solicitud, memoria y plan de trabajo; plan de financiación (anexo V); compromiso de cofinanciación (anexo VI); memoria de la entidad (anexo III); CIF, estatutos e inscripción registral; certificado sobre los directivos; declaración de capacidad económica; cuentas anuales de los dos últimos ejercicios; declaraciones responsables; compromiso de colaboración de la administración pública; indicadores previstos.",
+                                         "formulario":  [
+                                                            "Datos de la entidad y de la representación legal",
+                                                            "Tipología de beneficiario (A: tercer sector o economía social) y colectivo (discapacidad, mayores o ambos)",
+                                                            "Memoria del proyecto y plan de trabajo, con el elemento de innovación y la evaluación contrafactual",
+                                                            "Plan de financiación, con la cofinanciación nacional pública o privada",
+                                                            "Indicadores de realización y de resultado, y coste aproximado por participante",
+                                                            "Administración pública que colabora y su compromiso de escalar lo que funcione"
+                                                        ],
+                                         "plazo_presentacion":  "Un mes desde el día siguiente a la publicación en el BOE del 21-nov-2026, es decir, hasta el 21-dic-2026 (confirmar en la sede). Una sola solicitud por entidad.",
+                                         "forma_presentacion":  "Electrónica, en la sede del IMSERSO (sede.imserso.gob.es) o en el Registro Electrónico General de la Administración General del Estado"
+                                     }
+                  },
+                  {
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "La Comisión Europea abre una convocatoria de opiniones para evaluar el Reglamento europeo de evaluación de tecnologías sanitarias",
+                      "entidad":  "Comisión Europea (DG SANTE)",
+                      "estado":  null,
+                      "plazo":  "2027-01-18",
+                      "fecha":  "Abierta del 7 de diciembre de 2026 al 18 de enero de 2027",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "consulta pública",
+                                        "medicamentos"
+                                    ],
+                      "resumen":  "Bruselas evalúa cómo está funcionando el Reglamento (UE) 2021/2282, que fija las evaluaciones clínicas conjuntas de nuevos medicamentos en la UE, y estudia, entre otras cosas, cobrar tasas a la industria por las consultas científicas. Pacientes y cuidadores están entre los destinatarios; la consulta pública formal llegará en el primer trimestre de 2027.",
+                      "para_aspm":  "Si se quiere opinar sobre cómo se evalúan los futuros fármacos para el PMS, se puede responder en el portal «Díganos lo que piensa» o sumarse a la respuesta de FEDER o EURORDIS.",
+                      "url":  "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas",
+                      "url_bases":  "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17992-Evaluacion-de-las-tecnologias-sanitarias-evaluacion-de-las-normas-de-la-UE_es",
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "Los ministros de Sanidad de la UE fijan su postura para simplificar las normas de productos sanitarios, con vía preferente para dispositivos huérfanos y pediátricos",
+                      "entidad":  "Consejo de la UE (EPSCO Sanidad)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "2026-12-08",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "productos sanitarios"
+                                    ],
+                      "resumen":  "El Consejo aprobó su mandato para reformar los reglamentos de productos sanitarios y diagnóstico in vitro, con apoyo de España. Amplía la evaluación prioritaria de dispositivos innovadores y huérfanos a los pediátricos esenciales y crea vías específicas para tecnologías huérfanas, pediátricas y disruptivas; ahora negociará con el Parlamento Europeo.",
+                      "para_aspm":  "A seguir: puede facilitar que no desaparezcan del mercado dispositivos y pruebas para pocos pacientes, incluidos los de uso infantil.",
+                      "url":  "https://diariofarma.com/2026/12/08/espana-avala-simplificar-productos-sanitarios-e-in-vitro-y-exige-vigilancia-en-alto-riesgo",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "sector",
+                      "grupo":  "autismo",
+                      "titulo":  "Consulta de la Comisión Europea sobre los derechos de los pasajeros con discapacidad, abierta hasta el 8 de enero",
+                      "entidad":  "Autism-Europe",
+                      "estado":  null,
+                      "plazo":  "2027-01-08 (responder a la consulta, si se decide participar)",
+                      "fecha":  "Publicado el 8 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "consulta UE",
+                                        "transporte",
+                                        "incidencia"
+                                    ],
+                      "resumen":  "La Comisión Europea pregunta cómo deben cambiar las normas de derechos de los pasajeros (avión, tren, autobús de largo recorrido y barco) para atender mejor a las personas con discapacidad: asistencia, aviso previo, formación del personal, información accesible y reclamaciones. Pueden responder entidades y particulares, y Autism-Europe anima a familias y asociaciones a hacerlo. Lo que salga servirá para normas o iniciativas que la Comisión prepara en 2027.",
+                      "para_aspm":  "Oportunidad sencilla de incidencia europea: la ASPM puede responder como entidad y difundirla entre los socios para que aporten las dificultades al viajar con personas con grandes necesidades de apoyo.",
+                      "url":  "https://www.autismeurope.org/blog/2026/12/08/have-your-say-eu-public-consultation-on-the-rights-of-passengers-with-disabilities/",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "sector",
+                      "grupo":  "asociaciones",
+                      "titulo":  "Una asociación de pacientes pide públicamente al Servicio Andaluz de Salud un calendario para el cribado neonatal de la AME",
+                      "entidad":  "FundAME (vía FEDER)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Publicado el 4 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia",
+                                        "cribado neonatal",
+                                        "Andalucía"
+                                    ],
+                      "resumen":  "FundAME reclama al Servicio Andaluz de Salud un calendario público para incluir la atrofia muscular espinal en el cribado neonatal antes de que acabe 2026, y que se eliminen las demoras para acceder a tratamientos ya financiados. Denuncia que lleva tiempo insistiendo sin reunión ni respuesta, y que Andalucía y Extremadura son las únicas comunidades que aún no lo han incorporado; hace además un llamamiento a las fuerzas políticas.",
+                      "para_aspm":  "Ejemplo de incidencia autonómica de una asociación pequeña: publicar la reclamación y dirigirla a los partidos cuando la administración no responde.",
+                      "url":  "https://www.enfermedades-raras.org/movimiento-asociativo/actualidad-asociativa/fundame-reclama-al-servicio-andaluz-de-salud-un-calendario-para-incorporar-el-cribado-neonatal-de-la-ame-antes-de-finalizar-2026",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  }
+              ],
+    "actualizaciones":  [
+
+                        ]
+}
