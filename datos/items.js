@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-08 18:04",
+    "actualizado":  "2026-12-09 08:56",
     "ediciones":  [
+                      "2026-12-09",
                       "2026-12-08",
                       "2026-12-07",
                       "2026-12-06",
@@ -6635,6 +6636,66 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-08"
+                  },
+                  {
+                      "id":  "i33eb17766acc",
+                      "seccion":  "subvenciones",
+                      "grupo":  "privada",
+                      "titulo":  "Convocatoria de Ayudas 2027 de Fundación PortAventura (prevista)",
+                      "entidad":  "Fundació Privada PortAventura",
+                      "estado":  "proxima",
+                      "plazo":  null,
+                      "fecha":  "Suele abrir a mediados de enero, según la edición 2026 (bases publicadas el 13-ene-2026, cierre el 23-feb-2026; en 2025 abrió el 03-feb y cerró el 24-feb)",
+                      "importe":  "Edición 2026: hasta 4 proyectos, de 4.000 a 20.000 € cada uno (la cantidad final depende de lo que recauden los eventos solidarios de la fundación)",
+                      "etiquetas":  [
+                                        "infancia con discapacidad",
+                                        "trastornos del desarrollo",
+                                        "ámbito estatal"
+                                    ],
+                      "resumen":  "Ayudas para proyectos de entidades sin ánimo de lucro de toda España que mejoren el bienestar de niños y jóvenes vulnerables. Da prioridad a la enfermedad grave, la diversidad funcional y los trastornos del desarrollo o de salud mental, y puede incluir a la familia o a quien cuida. Se presenta por correo electrónico con una memoria de 4 páginas como máximo.",
+                      "para_aspm":  "Encaja muy bien: un trastorno del desarrollo como eje del proyecto puntúa al máximo. Conviene preparar ya una actividad para niños y jóvenes con sus familias, sin gastos de personal y con voluntariado o recursos propios, porque el plazo suele ser de unas 5-6 semanas.",
+                      "url":  "https://fundacionportaventura.org/wp-content/uploads/2026/01/Convocatoria2026_ESP.pdf",
+                      "url_bases":  "https://fundacionportaventura.org/wp-content/uploads/2026/01/Convocatoria2026_ESP.pdf",
+                      "requisitos":  {
+                                         "beneficiarios":  "Personas jurídicas sin ánimo de lucro, bien constituidas e inscritas en su registro (bases de 2026)",
+                                         "requisitos_entidad":  "Actividad en España; acogida a la Ley 49/2002 si procede; al corriente con Hacienda y la Seguridad Social; aceptar las bases y el Código Ético de la fundación",
+                                         "ambito_territorial":  "Estatal. Suman 1 punto más las entidades centradas en la provincia de Tarragona y las que no hayan recibido donaciones de la fundación en los últimos 3 años",
+                                         "actividades_financiables":  "Proyectos sociales para infancia y juventud: enfermedad grave u hospitalización, diversidad funcional, trastornos del desarrollo o de salud mental, y bienestar emocional, social o relacional del menor y de su familia o quien lo cuida. Ejecución de 12 meses como máximo (en 2026, de abril de 2026 a marzo de 2027)",
+                                         "gastos_subvencionables":  "Gastos directos del proyecto. Excluye nóminas y costes de personal, deudas, gastos financieros, tasas, multas y lo que no esté directamente ligado al proyecto",
+                                         "importe_max":  "20.000 € por proyecto (edición 2026)",
+                                         "cofinanciacion":  "No se exige; se valora que el proyecto sea viable con recursos ya existentes (voluntariado, alianzas, recursos propios)",
+                                         "criterios_valoracion":  "Sobre 12 puntos: encaje con la fundación (infancia y juventud; enfermedad grave, discapacidad o trastornos del desarrollo como eje), hasta 4; impacto e indicadores, hasta 3; gasto directo alto y sin personal, hasta 3; gobernanza y seguimiento, hasta 2; además, valoración de la entidad (territorio, capacidad técnica, ayudas previas)",
+                                         "documentacion":  "Carta de solicitud firmada por la presidencia (Anexo 1); certificado registral con el órgano de gobierno y el depósito de cuentas; certificado de la Ley 49/2002; certificados de Hacienda y Seguridad Social; acuerdo del órgano de gobierno para presentarse; memoria del proyecto (Anexo 2); titularidad de la cuenta bancaria; datos de contacto",
+                                         "formulario":  [
+                                                            "Anexo 1: carta de solicitud",
+                                                            "Anexo 2: memoria (objetivos y ODS, descripción y calendario, beneficiarios directos e indirectos, presupuesto detallado, evaluación y seguimiento, comunicación; 4 páginas como máximo, Arial 11)"
+                                                        ],
+                                         "plazo_presentacion":  "Por confirmar para 2027 (en 2026, hasta el 23-feb-2026)",
+                                         "forma_presentacion":  "En 2026, por correo electrónico a la dirección de la fundación indicada en las bases, todo en PDF y en un solo envío"
+                                     },
+                      "primera_edicion":  "2026-12-09"
+                  },
+                  {
+                      "id":  "i7de284677167",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "La Plataforma de Organizaciones de Pacientes presenta un informe sobre los derechos de niños y adolescentes con enfermedades crónicas",
+                      "entidad":  "Plataforma de Organizaciones de Pacientes (POP)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "4 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "infancia",
+                                        "incidencia",
+                                        "educación"
+                                    ],
+                      "resumen":  "El «Informe Interterritorial sobre derechos de la infancia y adolescencia con enfermedades crónicas» calcula una media de 2,5 años hasta un diagnóstico acertado; más de la mitad de los menores ha sufrido acoso o aislamiento en el colegio y el 65 % de las familias se siente aislada. Hace 15 propuestas: colegios inclusivos, coordinación entre colegio, familia y sanitarios, apoyo psicológico continuado, mejor paso de pediatría a adultos y medidas de conciliación y protección económica para las familias cuidadoras.",
+                      "para_aspm":  "Sirve como fuente de datos para la incidencia en educación inclusiva y en apoyo a las familias cuidadoras ante el nuevo Gobierno.",
+                      "url":  "https://plataformadepacientes.org/los-menores-con-enfermedades-cronicas-padecen-retrasos-de-diagnostico-y-escaso-apoyo-psicosocial-y-educativo/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-09"
                   }
               ]
 };
