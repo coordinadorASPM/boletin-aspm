@@ -78,6 +78,7 @@ footer{color:var(--muted);font-size:13px;padding-block:20px}
     <div class="saludo"><h2 id="saludo">¿Qué quieres abrir?</h2><button class="btn" id="btnSalir" type="button">Salir</button></div>
     <div class="menu">
       <a class="opcion" href="boletin/" id="optBoletin" hidden><b>Boletín diario</b><span>Subvenciones, legislación, sector, sociedades médicas, Phelan-McDermid e investigación. Valora cada ficha.</span></a>
+      <a class="opcion" href="resoluciones/" id="optResol" hidden><b>Resoluciones <span id="nResol" style="font-size:14px;color:#fff;background:#38b000;border-radius:999px;padding:1px 9px;margin-left:4px" hidden></span></b><span>Subvenciones presentadas y si ya se han resuelto. Claude lo revisa cada mañana.</span></a>
       <a class="opcion" href="certificados/" id="optCert"><b>Certificados y firmas</b><span>Certificados de donación, documentos para firmar y actas de la junta.</span></a>
       <a class="opcion" href="certificados/#tareas" id="optTareas" hidden><b>Tareas</b><span>Tus tareas y las del equipo, ordenadas por urgencia, con aviso diario en Google Calendar.</span></a>
       <a class="opcion" href="certificados/#horas" id="optHoras" hidden><b>Horas del equipo</b><span>Informe mensual de horas trabajadas y extras para la junta, desde los Excel de Bixpe.</span></a>
@@ -106,10 +107,16 @@ async function entrar(){
   if (!session) return verAcceso(params.get("msg") === "sin-acceso" ? "Esta cuenta no tiene acceso." : "");
   const { data:perfil } = await sb.from("perfiles").select("rol").eq("id", session.user.id).maybeSingle();
   if (!perfil){ await sb.auth.signOut(); return verAcceso("Esta cuenta no tiene acceso."); }
-  if (perfil.rol !== "coordinadora"){ location.replace("certificados/" + location.hash); return; }
-  if (params.get("ir") === "boletin"){ location.replace("boletin/"); return; }
+  const gestiona = perfil.rol === "coordinadora" || perfil.rol === "trabajadora_social";
+  if (gestiona && params.get("ir") === "resoluciones"){ location.replace("resoluciones/"); return; }
+  // La trabajadora social ve el menú (Certificados y Resoluciones); el resto de cuentas va directo a certificados
+  if (perfil.rol !== "coordinadora" && (!gestiona || location.hash)){ location.replace("certificados/" + location.hash); return; }
+  if (perfil.rol === "coordinadora" && params.get("ir") === "boletin"){ location.replace("boletin/"); return; }
   $("#cargando").hidden = true; $("#formAcceso").hidden = true;
-  $("#optBoletin").hidden = false; $("#optTareas").hidden = false; $("#optHoras").hidden = false; $("#menu").hidden = false;
+  if (perfil.rol === "coordinadora"){ $("#optBoletin").hidden = false; $("#optTareas").hidden = false; $("#optHoras").hidden = false; }
+  $("#optResol").hidden = false; $("#menu").hidden = false;
+  const { count } = await sb.from("subvenciones_seguimiento").select("id", { count:"exact", head:true }).eq("nuevo", true).eq("archivado", false);
+  if (count){ $("#nResol").textContent = count + (count === 1 ? " nueva" : " nuevas"); $("#nResol").hidden = false; }
 }
 $("#formAcceso").addEventListener("submit", async ev => {
   ev.preventDefault();

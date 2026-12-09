@@ -315,7 +315,7 @@
       <header class="top"><div class="wrap">
         <span class="logo"><img src="../img/logo.png" alt="Asociación Síndrome Phelan-McDermid"></span>
         <div class="titulo">${modoHoras ? '<h1>Horas del equipo</h1><p>Informe mensual de horas trabajadas y extras para la junta</p>' : modoTareas ? '<h1>Tareas</h1><p>Tus tareas y las del equipo, ordenadas por urgencia</p>' : '<h1>Certificados y firmas</h1><p>Certificados de donación, documentos para firmar y actas de la junta</p>'}</div>
-        <div class="quien">${S.yo.rol === 'coordinadora' ? '<a class="btn" href="../">Menú</a>' : ''}<span class="chip">${esc(ROL[S.yo.rol])} · ${esc(S.yo.email)}</span>
+        <div class="quien">${gestiona() ? '<a class="btn" href="../">Menú</a>' : ''}<span class="chip">${esc(ROL[S.yo.rol])} · ${esc(S.yo.email)}</span>
           <button class="btn sutil" type="button" id="btnSalir">Salir</button></div>
       </div></header>
       ${aparte ? '' : `<nav class="vistas" aria-label="Secciones"><div class="wrap">

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Resoluciones de subvenciones · ASPM</title>
+<link rel="icon" href="../img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f1; --surface:#ffffff; --surface-2:#eef3ec; --ink:#1d2a21; --muted:#56655a; --line:#d9e3d6;
+  --brand:#1a692d; --brand-deep:#004b23; --brand-bright:#38b000; --brand-soft:#e4f1e0;
+  --ok:#1a692d; --ok-soft:#dff0db; --no:#a3262a; --no-soft:#f8e1e1; --warn:#9a5b00; --warn-soft:#fbeed8;
+  --info:#0b5f8a; --info-soft:#e0eff7; --focus:#38b000;
+  --shadow:0 1px 2px rgba(0,40,20,.06),0 2px 10px rgba(0,40,20,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ color-scheme:dark;
+    --bg:#101612; --surface:#18201b; --surface-2:#1f2a23; --ink:#e6eee7; --muted:#9db0a2; --line:#2c3a31;
+    --brand:#5cc27a; --brand-deep:#8fdca3; --brand-bright:#6fd23e; --brand-soft:#1f3527;
+    --ok:#6fd08a; --ok-soft:#1d3526; --no:#f09a9d; --no-soft:#3a1f21; --warn:#f0b35e; --warn-soft:#382a17;
+    --info:#7cc2ea; --info-soft:#17303d; --focus:#6fd23e; --shadow:none; }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif}
+a{color:var(--brand)}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:16px}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;text-wrap:balance}
+.top{background:var(--surface);border-bottom:4px solid var(--brand)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:14px}
+.logo{background:#fff;border-radius:10px;padding:6px 10px;display:flex}
+.logo img{height:44px;width:auto;display:block}
+.titulo{flex:1 1 260px}
+.titulo h1{font-size:22px;margin:0;color:var(--brand-deep)}
+.titulo p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.acc-top{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--brand)}
+.btn.primario{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.sutil{border-color:transparent;background:transparent;color:var(--muted);padding-inline:8px}
+.btn[disabled]{opacity:.55;cursor:default}
+.aviso{margin:14px 0 0;padding:10px 14px;border-radius:10px;font-size:14px}
+.aviso.rojo{background:var(--no-soft);color:var(--no);font-weight:600}
+.aviso.info{background:var(--info-soft);color:var(--info)}
+.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0 6px}
+.dato{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.dato b{display:block;font-family:Montserrat,sans-serif;font-size:24px;font-variant-numeric:tabular-nums}
+.dato span{color:var(--muted);font-size:13px}
+.dato.nuevo b{color:var(--brand-bright)} .dato.pend b{color:var(--warn)} .dato.ok b{color:var(--ok)} .dato.no b{color:var(--no)}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 4px}
+.filtros input[type=search]{flex:1 1 240px;min-width:0;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.bloque{margin:24px 0}
+.bloque>h2{font-size:19px;margin:0 0 10px;color:var(--brand-deep);display:flex;align-items:baseline;gap:10px}
+.bloque>h2 .n{font-family:Manrope,sans-serif;font-size:14px;color:var(--muted);font-weight:600}
+.tarjetas{display:grid;gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.card.es-nuevo{border:2px solid var(--brand-bright)}
+.card h3{font-size:16px;line-height:1.35;margin:0 0 2px}
+.card .who{font-size:13px;color:var(--muted);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.chip{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted);font-weight:600}
+.chip.nuevo{background:var(--brand-bright);color:#fff}
+.chip.pendiente{background:var(--warn-soft);color:var(--warn)}
+.chip.concedida{background:var(--ok-soft);color:var(--ok)}
+.chip.denegada{background:var(--no-soft);color:var(--no)}
+.chip.otra{background:var(--info-soft);color:var(--info)}
+.chip.urgente{background:var(--no);color:#fff}
+.card p{margin:0 0 8px}
+.datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px 16px;font-size:14px;margin:0 0 8px}
+.datos div span{color:var(--muted)}
+.accion{font-size:14px;background:var(--warn-soft);border-radius:8px;padding:8px 12px;margin:0 0 8px}
+.revision{font-size:13px;color:var(--muted);margin:0 0 8px}
+.notas{font-size:14px;background:var(--surface-2);border-radius:8px;padding:8px 12px;margin:0 0 8px;white-space:pre-wrap}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.vacio{color:var(--muted);font-style:italic;padding:8px 0}
+details.archivo summary{cursor:pointer;font-family:Montserrat,sans-serif;font-weight:700;color:var(--muted)}
+dialog{border:0;border-radius:16px;padding:0;max-width:640px;width:calc(100% - 32px);background:var(--surface);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(0,20,10,.45)}
+.dlg{padding:20px 22px;display:grid;gap:10px}
+.dlg h2{margin:0;font-size:19px;color:var(--brand-deep)}
+.dlg label{display:grid;gap:3px;font-size:13px;font-weight:700;color:var(--muted)}
+.dlg input,.dlg textarea,.dlg select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-weight:400;font-size:14px;color:var(--ink)}
+.dlg textarea{min-height:64px;resize:vertical}
+.dlg .dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dlg .pie{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:50}
+footer{color:var(--muted);font-size:13px;padding-block:24px}
+#bloqueo{text-align:center;color:var(--muted);padding:60px 16px}
+@media (max-width:600px){.titulo h1{font-size:19px}.logo img{height:36px}.dlg .dos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="bloqueo"><p>Comprobando el acceso…</p></div>
+
+<header class="top" hidden>
+  <div class="wrap">
+    <a class="logo" href="https://22q13.org.es" target="_blank" rel="noopener" aria-label="Web de la ASPM"><img src="../img/logo.png" alt="Asociación Síndrome Phelan-McDermid"></a>
+    <div class="titulo">
+      <h1>Resoluciones de subvenciones</h1>
+      <p>Lo que hemos presentado y si ya se ha resuelto. Claude lo revisa cada mañana.</p>
+    </div>
+    <div class="acc-top">
+      <a class="btn" href="../">Menú</a>
+      <button class="btn primario" id="btnNueva" type="button">+ Añadir solicitud</button>
+      <button class="btn sutil" id="btnSalir" type="button">Salir</button>
+    </div>
+  </div>
+  <div class="wrap"><div id="avisos"></div></div>
+</header>
+
+<main class="wrap" hidden>
+  <div class="resumen" id="resumen"></div>
+  <div class="filtros"><input type="search" id="q" placeholder="Buscar: IRPF, FEDER, AlfaSAAC…" aria-label="Buscar"></div>
+  <div id="contenido"></div>
+</main>
+
+<footer hidden><div class="wrap">
+  Fuente de las solicitudes: hoja «Registro Ayudas APMS» (solo se lee, no se modifica) y las que se añadan aquí.
+  Comprueba siempre la resolución en la fuente oficial.
+</div></footer>
+
+<dialog id="dlg"><form class="dlg" id="frm" method="dialog">
+  <h2 id="dlgTit">Solicitud</h2>
+  <label>Convocatoria *<input name="convocatoria" required></label>
+  <div class="dos">
+    <label>Entidad convocante<input name="entidad"></label>
+    <label>Proyecto presentado<input name="proyecto"></label>
+  </div>
+  <div class="dos">
+    <label>Fecha de presentación<input name="fecha_presentacion" placeholder="p. ej. 15/12/2026"></label>
+    <label>Importe solicitado<input name="importe_solicitado"></label>
+  </div>
+  <div class="dos">
+    <label>Nº de expediente<input name="expediente"></label>
+    <label>Resolución prevista<input name="fecha_prevista"></label>
+  </div>
+  <label>Página donde se publicará la resolución<input name="url_seguimiento" type="url" placeholder="https://…"></label>
+  <div class="dos">
+    <label>Estado<select name="estado">
+      <option value="pendiente">Pendiente</option><option value="concedida">Concedida</option>
+      <option value="denegada">Denegada</option><option value="otra">Otra (desistida, inadmitida…)</option></select></label>
+    <label>Importe concedido<input name="importe_concedido"></label>
+  </div>
+  <div class="dos">
+    <label>Fecha de la resolución<input name="fecha_resolucion" type="date"></label>
+    <label>Enlace a la resolución<input name="url_resolucion" type="url"></label>
+  </div>
+  <label>Resultado<textarea name="resultado"></textarea></label>
+  <div class="dos">
+    <label>Próximo paso<input name="proxima_accion"></label>
+    <label>Fecha límite<input name="fecha_limite" type="date"></label>
+  </div>
+  <label>Notas del equipo<textarea name="notas"></textarea></label>
+  <div class="pie">
+    <button class="btn sutil" id="btnArchivar" type="button">Archivar</button>
+    <button class="btn" value="cancel" formnovalidate>Cancelar</button>
+    <button class="btn primario" id="btnGuardar" value="ok">Guardar</button>
+  </div>
+</form></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+"use strict";
+const SB_URL = "https://wvghcsshumbqhoecsjep.supabase.co";
+const SB_KEY = "sb_publishable_KROMQrcTW7pyPSVpqOpyiw_Rd6hK2YT"; // clave pública (la misma que el resto de herramientas)
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url = u => /^https?:\/\//i.test(u || "") ? u : "";
+const hoyISO = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset()*60000).toISOString().slice(0,10); };
+const dias = (a,b) => Math.round((new Date(b+"T12:00:00") - new Date(a+"T12:00:00"))/86400000);
+const fmt = iso => iso ? new Date(iso.slice(0,10)+"T12:00:00").toLocaleDateString("es-ES",{day:"numeric",month:"short",year:"numeric"}) : "";
+const ESTADO = {pendiente:"Pendiente", concedida:"Concedida", denegada:"Denegada", otra:"Otra"};
+const CAMPOS = ["convocatoria","entidad","proyecto","fecha_presentacion","importe_solicitado","expediente","fecha_prevista",
+  "url_seguimiento","estado","importe_concedido","fecha_resolucion","url_resolucion","resultado","proxima_accion","fecha_limite","notas"];
+const st = { sb:null, filas:[], editando:null };
+
+function toast(msg){ const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 3200); }
+
+async function cargar(){
+  const { data, error } = await st.sb.from("subvenciones_seguimiento").select("*").order("creado");
+  if (error){ toast("No se han podido cargar los datos."); return; }
+  st.filas = data || []; pintar();
+}
+
+function tarjeta(f){
+  const hoy = hoyISO();
+  const limite = f.fecha_limite || null;
+  const nDias = limite ? dias(hoy, limite) : null;
+  const chips = [
+    f.nuevo ? `<span class="chip nuevo">Resolución nueva</span>` : "",
+    `<span class="chip ${esc(f.estado)}">${esc(ESTADO[f.estado] || f.estado)}</span>`,
+    limite && nDias >= 0 ? `<span class="chip ${nDias <= 10 ? "urgente" : "pendiente"}">Límite ${fmt(limite)}${nDias <= 10 ? ` · ${nDias} días` : ""}</span>` : "",
+    f.origen === "claude" ? `<span class="chip">Añadida por Claude</span>` : ""
+  ].join("");
+  const datos = [
+    ["Presentada", f.fecha_presentacion], ["Proyecto", f.proyecto], ["Solicitado", f.importe_solicitado],
+    ["Concedido", f.importe_concedido], ["Expediente", f.expediente], ["Resolución", f.fecha_resolucion ? fmt(f.fecha_resolucion) : ""],
+    ["Prevista", f.estado === "pendiente" ? f.fecha_prevista : ""]
+  ].filter(d => d[1]).map(d => `<div><span>${d[0]}:</span> ${esc(d[1])}</div>`).join("");
+  const rev = f.ultima_revision ? `Última revisión de Claude: ${fmt(f.ultima_revision)}${f.nota_revision ? ` · ${esc(f.nota_revision)}` : ""}` : "Aún sin revisar por Claude.";
+  return `<article class="card ${f.nuevo ? "es-nuevo" : ""}" data-id="${esc(f.id)}">
+    <div class="chips">${chips}</div>
+    <h3>${esc(f.convocatoria)}</h3>
+    <div class="who">${esc(f.entidad || "")}</div>
+    <div class="datos">${datos}</div>
+    ${f.resultado ? `<p>${esc(f.resultado)}</p>` : ""}
+    ${f.proxima_accion ? `<div class="accion"><b>Próximo paso:</b> ${esc(f.proxima_accion)}</div>` : ""}
+    ${f.notas ? `<div class="notas">${esc(f.notas)}</div>` : ""}
+    <p class="revision">${rev}</p>
+    <div class="acciones">
+      ${f.nuevo ? `<button class="btn primario" data-visto type="button">Ya lo he visto</button>` : ""}
+      ${url(f.url_resolucion) ? `<a class="btn" href="${esc(url(f.url_resolucion))}" target="_blank" rel="noopener">Ver resolución</a>` : ""}
+      ${url(f.url_seguimiento) ? `<a class="btn" href="${esc(url(f.url_seguimiento))}" target="_blank" rel="noopener">Página de la convocatoria</a>` : ""}
+      <button class="btn sutil" data-editar type="button">Editar</button>
+    </div>
+  </article>`;
+}
+
+function pintar(){
+  const q = $("#q").value.trim().toLowerCase();
+  const ok = f => !q || [f.convocatoria,f.entidad,f.proyecto,f.expediente,f.resultado,f.notas].join(" ").toLowerCase().includes(q);
+  const vivas = st.filas.filter(f => !f.archivado);
+  const nuevas = vivas.filter(f => f.nuevo);
+  const pend = vivas.filter(f => !f.nuevo && f.estado === "pendiente");
+  const resueltas = vivas.filter(f => !f.nuevo && f.estado !== "pendiente")
+    .sort((a,b) => (b.fecha_resolucion || "").localeCompare(a.fecha_resolucion || ""));
+  const archivadas = st.filas.filter(f => f.archivado);
+  $("#resumen").innerHTML = [
+    ["nuevo", nuevas.length, "Resoluciones nuevas"], ["pend", pend.length, "Pendientes"],
+    ["ok", vivas.filter(f => f.estado === "concedida").length, "Concedidas"], ["no", vivas.filter(f => f.estado === "denegada").length, "Denegadas"]
+  ].map(d => `<div class="dato ${d[0]}"><b>${d[1]}</b><span>${d[2]}</span></div>`).join("");
+  const bloque = (tit, lista, vacio) => `<section class="bloque"><h2>${tit} <span class="n">${lista.filter(ok).length}</span></h2>
+    <div class="tarjetas">${lista.filter(ok).map(tarjeta).join("") || `<p class="vacio">${vacio}</p>`}</div></section>`;
+  $("#contenido").innerHTML =
+    (nuevas.length ? bloque("Resoluciones nuevas", nuevas, "") : "") +
+    bloque("Pendientes de resolución", pend, "No hay solicitudes pendientes.") +
+    bloque("Resueltas", resueltas, "Todavía no hay ninguna resuelta.") +
+    (archivadas.length ? `<details class="archivo bloque"><summary>Archivadas (${archivadas.length})</summary><div class="tarjetas" style="margin-top:10px">${archivadas.filter(ok).map(tarjeta).join("")}</div></details>` : "");
+  // Aviso si la revisión diaria se ha parado (regla: toda automatización avisa cuando deja de generarse)
+  const ult = st.filas.map(f => f.ultima_revision).filter(Boolean).sort().pop();
+  const retraso = ult ? dias(ult.slice(0,10), hoyISO()) : null;
+  $("#avisos").innerHTML = retraso !== null && retraso >= 2
+    ? `<div class="aviso rojo">La revisión diaria de Claude no se ha hecho desde el ${fmt(ult)} (${retraso} días). Comprueba que el PC y la app de Claude estén encendidos.</div>` : "";
+}
+
+function abrir(f){
+  st.editando = f || null;
+  $("#dlgTit").textContent = f ? "Editar solicitud" : "Añadir solicitud";
+  $("#btnArchivar").hidden = !f;
+  $("#btnArchivar").textContent = f && f.archivado ? "Desarchivar" : "Archivar";
+  const frm = $("#frm");
+  CAMPOS.forEach(c => { frm.elements[c].value = f ? (f[c] ?? "") : (c === "estado" ? "pendiente" : ""); });
+  $("#dlg").showModal();
+}
+
+async function guardar(cambios){
+  const f = st.editando;
+  const { error } = f ? await st.sb.from("subvenciones_seguimiento").update(cambios).eq("id", f.id)
+                      : await st.sb.from("subvenciones_seguimiento").insert({...cambios, anio: new Date().getFullYear(), origen:"manual"});
+  if (error){ toast("No se ha podido guardar."); return false; }
+  toast("Guardado."); await cargar(); return true;
+}
+
+$("#frm").addEventListener("submit", async ev => {
+  if (ev.submitter && ev.submitter.value !== "ok") return;
+  ev.preventDefault();
+  const frm = $("#frm"), cambios = {};
+  CAMPOS.forEach(c => { const v = frm.elements[c].value.trim(); cambios[c] = v === "" ? null : v; });
+  if (!cambios.convocatoria){ frm.elements.convocatoria.focus(); return; }
+  if (cambios.estado !== "pendiente" && st.editando && st.editando.nuevo) cambios.nuevo = false;
+  if (await guardar(cambios)) $("#dlg").close();
+});
+$("#btnArchivar").addEventListener("click", async () => {
+  if (!st.editando) return;
+  if (await guardar({archivado: !st.editando.archivado, nuevo:false})) $("#dlg").close();
+});
+$("#btnNueva").addEventListener("click", () => abrir(null));
+$("#q").addEventListener("input", pintar);
+$("#contenido").addEventListener("click", async ev => {
+  const card = ev.target.closest(".card"); if (!card) return;
+  const f = st.filas.find(x => x.id === card.dataset.id); if (!f) return;
+  if (ev.target.closest("[data-editar]")) abrir(f);
+  if (ev.target.closest("[data-visto]")){ st.editando = f; await guardar({nuevo:false}); st.editando = null; }
+});
+
+(async () => {
+  const sb = window.supabase.createClient(SB_URL, SB_KEY, {auth:{storage:window.sessionStorage, persistSession:true, autoRefreshToken:true}});
+  const { data:{ session } } = await sb.auth.getSession();
+  if (!session){ location.replace("../?ir=resoluciones"); return; }
+  const { data:perfil } = await sb.from("perfiles").select("rol").eq("id", session.user.id).maybeSingle();
+  if (!perfil){ await sb.auth.signOut(); location.replace("../?msg=sin-acceso"); return; }
+  if (perfil.rol !== "coordinadora" && perfil.rol !== "trabajadora_social"){ location.replace("../certificados/"); return; }
+  st.sb = sb;
+  sb.auth.onAuthStateChange(ev => { if (ev === "SIGNED_OUT") location.replace("../"); });
+  $("#btnSalir").addEventListener("click", async () => { await sb.auth.signOut(); location.replace("../"); });
+  $("#bloqueo").hidden = true;
+  document.querySelectorAll("header,main,footer").forEach(e => e.hidden = false);
+  await cargar();
+})().catch(() => { $("#bloqueo p").textContent = "No se ha podido conectar. Revisa la conexión y recarga la página."; });
+</script>
+</body>
+</html>
