@@ -1708,8 +1708,62 @@
     }
     const COLS = [['jornada', 'Horas en jornada'], ['prol', 'Extras por alargar la jornada'], ['act', 'Extras por actividades'], ['junta', 'Extras en junta directiva'],
       ['anterior', 'Pendiente del mes anterior'], ['comp', 'Compensadas'], ['pendiente', 'Pendiente de compensar'], ['deber', 'Horas de menos'], ['total', 'Total horas']];
+
+    // Lo que ya está en la hoja «Horas equipo AAAA» de Drive (desde el 2026-12-09): se lee solo al abrir, sin subir nada
+    const anyoVer = S.horasAnyo || (S.horasAnyo = H.mes.slice(0, 4));
+    if (S.horasVer === undefined && S.ajustes.apps_script_url) {
+      S.horasVer = 'cargando';
+      google('horas_ver', { anyo: anyoVer })
+        .then(r => { S.horasVer = r; if (!S.horasMesVer && r.meses.length) S.horasMesVer = r.meses[r.meses.length - 1].mes; })
+        .catch(e => { S.horasVer = { error: e.message }; })
+        .then(() => { if (S.vista === 'horas') pintar(); });
+    }
+    const V = S.horasVer, mesTxt = m => { const [a, n] = m.split('-').map(Number); return MESES_ES[n - 1] + ' ' + a; };
+    let verHtml;
+    if (!S.ajustes.apps_script_url) verHtml = '<p class="sub">Falta la dirección del script de Google en Ajustes.</p>';
+    else if (V === 'cargando' || V === undefined) verHtml = '<p class="sub">Leyendo la hoja de horas de Drive…</p>';
+    else if (V.error) verHtml = `<div class="error">No se ha podido leer la hoja de horas: ${esc(V.error)}</div><button class="btn" type="button" id="btnVerOtra">Reintentar</button>`;
+    else if (!V.meses.length) verHtml = `<p class="sub">Todavía no hay ningún mes en la hoja «Horas equipo ${esc(V.anyo)}».</p>`;
+    else {
+      const M = V.meses.find(m => m.mes === S.horasMesVer) || V.meses[V.meses.length - 1];
+      const tot = M.filas.find(f => /^total/i.test(f.cargo)), cargos = M.filas.filter(f => f !== tot);
+      const COLS_V = COLS.slice(0, 4).concat([['extras', 'Total extras hechas']], COLS.slice(4));
+      const acCargos = V.meses[V.meses.length - 1].filas.filter(f => !/^total/i.test(f.cargo)).map(f => f.cargo);
+      verHtml = `
+        ${V.meses.length > 1 ? `<div class="segmentos">${V.meses.map(m => `<button class="seg" type="button" data-mesver="${m.mes}" aria-current="${m.mes === M.mes}">${esc(mesTxt(m.mes))}</button>`).join('')}</div>` : ''}
+        <h3 style="margin-bottom:4px">${esc(mesTxt(M.mes).replace(/^./, c => c.toUpperCase()))}</h3>
+        <p class="sub" style="margin:0">${esc(M.periodo)}</p>
+        <div class="tabla-scroll"><table class="tabla-horas">
+          <thead><tr><th>Cargo</th>${COLS_V.map(c => `<th>${c[1]}</th>`).join('')}</tr></thead>
+          <tbody>${cargos.map(f => `<tr><td>${esc(f.cargo)}</td>${f.sin ? `<td colspan="5" class="sin">Sin datos de Bixpe</td>` + COLS_V.slice(5).map(c => `<td>${c[0] === 'total' ? '' : fmt(f[c[0]])}</td>`).join('') : COLS_V.map(c => `<td>${fmt(f[c[0]])}</td>`).join('')}</tr>`).join('')}
+          ${tot ? `<tr style="font-weight:700;background:var(--surface-2)"><td>Total equipo</td>${COLS_V.map(c => `<td>${fmt(tot[c[0]])}</td>`).join('')}</tr>` : ''}</tbody>
+        </table></div>
+        <p style="margin:12px 0 0">${[M.pdf && `<a href="${esc(M.pdf)}" target="_blank" rel="noopener">PDF del mes</a>`, M.xlsx && `<a href="${esc(M.xlsx)}" target="_blank" rel="noopener">Excel del mes</a>`,
+          `<a href="${esc(V.hoja)}" target="_blank" rel="noopener">hoja del año en Drive</a>`].filter(Boolean).join(' · ')}</p>
+        ${M.notas.length ? `<details class="reglas" style="margin-top:10px"><summary>Notas del mes</summary><ul>${M.notas.map(n => `<li>${esc(n)}</li>`).join('')}</ul></details>` : ''}
+        <h3 style="margin:22px 0 4px">Acumulado ${esc(V.anyo)}</h3>
+        <p class="sub" style="margin:0">Extras hechas en cada mes y lo que queda pendiente de compensar al final del mes.</p>
+        <div class="tabla-scroll"><table class="tabla-horas">
+          <thead><tr><th rowspan="2">Mes</th>${acCargos.map(c => `<th colspan="2">${esc(c)}</th>`).join('')}<th colspan="2">Total equipo</th></tr>
+            <tr>${acCargos.concat(['t']).map(() => '<th>Extras hechas</th><th>Pendiente</th>').join('')}</tr></thead>
+          <tbody>${V.meses.map(m => {
+            const fila = c => m.filas.find(f => f.cargo === c), t = m.filas.find(f => /^total/i.test(f.cargo));
+            return `<tr><td>${esc(mesTxt(m.mes).replace(/^./, c => c.toUpperCase()))}</td>${acCargos.map(c => { const f = fila(c); return f ? `<td>${f.sin ? '—' : fmt(f.extras)}</td><td>${fmt(f.pendiente)}</td>` : '<td></td><td></td>'; }).join('')}
+              <td><b>${t ? fmt(t.extras) : ''}</b></td><td><b>${t ? fmt(t.pendiente) : ''}</b></td></tr>`;
+          }).join('')}
+          ${V.meses.length > 1 ? `<tr style="font-weight:700;background:var(--surface-2)"><td>Total año</td>${acCargos.map(c => `<td>${fmt(V.meses.reduce((s, m) => { const f = m.filas.find(x => x.cargo === c); return s + (f ? f.extras : 0); }, 0))}</td><td></td>`).join('')}
+            <td>${fmt(V.meses.reduce((s, m) => { const t = m.filas.find(f => /^total/i.test(f.cargo)); return s + (t ? t.extras : 0); }, 0))}</td><td></td></tr>` : ''}</tbody>
+        </table></div>`;
+    }
+    const manualAbierto = S.horasManual || H.tabla || Object.keys(H.datos).length;
     el.innerHTML = `<section class="panel">
-      <h2>Informe mensual de horas para la junta</h2>
+      <h2>Horas del equipo · ${esc(anyoVer)}</h2>
+      <p class="sub">Lo que hay en la hoja «Horas equipo ${esc(anyoVer)}» de Drive. Se rellena solo cuando llegan los Excel de Bixpe por correo a fin de mes.</p>
+      ${verHtml}
+    </section>
+    <details class="panel" id="horasManual" ${manualAbierto ? 'open' : ''}><summary style="cursor:pointer"><b>Generar o rehacer un informe a mano</b>
+      <span class="ayuda">Solo si hace falta corregir un mes: normalmente el informe se genera solo con los Excel del correo.</span></summary>
+      <h2 style="margin-top:14px">Informe mensual de horas para la junta</h2>
       <p class="sub">Sube el Excel de Bixpe de cada empleada. El archivo se lee en este ordenador: a Google solo llegan, para cada día, las horas trabajadas,
         la diferencia con la jornada prevista y la hora de fin, sin nombres. El informe se guarda en tu carpeta de horas de Drive.</p>
       <details class="reglas"><summary>Reglas que se aplican</summary><ul>
@@ -1750,7 +1804,10 @@
       <div class="aviso verde" style="margin-top:12px">Informe guardado en Drive:
         <a href="${esc(H.tabla.pdf)}" target="_blank" rel="noopener">PDF</a> · <a href="${esc(H.tabla.xlsx)}" target="_blank" rel="noopener">Excel</a> ·
         <a href="${esc(H.tabla.hoja)}" target="_blank" rel="noopener">hoja del año</a></div>` : ''}</div>
-    </section>`;
+    </details>`;
+    $('#horasManual').ontoggle = e => { S.horasManual = e.target.open; };
+    el.querySelectorAll('[data-mesver]').forEach(b => b.onclick = () => { S.horasMesVer = b.dataset.mesver; pintar(); });
+    if ($('#btnVerOtra')) $('#btnVerOtra').onclick = () => { S.horasVer = undefined; pintar(); };
     const err = m => { const e = $('#errHoras'); e.textContent = m; e.hidden = !m; };
     const diasJunta = () => {
       const v = $('#h_junta').value.trim(); if (!v) return [];
@@ -1789,7 +1846,7 @@
       const btn = $('#btnHoras'); btn.disabled = true; btn.textContent = 'Generando…';
       try {
         const r = await google('horas_informe', { mes: H.mes, desde: H.desde, hasta: H.hasta, junta, filas });
-        H.tabla = r; pintar();
+        H.tabla = r; S.horasVer = undefined; S.horasMesVer = H.mes; pintar();
       } catch (e) { err('No se ha podido generar: ' + e.message); btn.disabled = false; btn.textContent = 'Generar informe en Drive'; }
     };
   }
