@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-09 08:56",
+    "actualizado":  "2026-12-10 08:50",
     "ediciones":  [
+                      "2026-12-10",
                       "2026-12-09",
                       "2026-12-08",
                       "2026-12-07",
@@ -6696,6 +6697,72 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-09"
+                  },
+                  {
+                      "id":  "i2b9c99c15e71",
+                      "seccion":  "legislacion",
+                      "grupo":  "espana",
+                      "titulo":  "Orden PJC/1318/2026: el sector público estatal reservará el 15 % de ciertos contratos a centros especiales de empleo de iniciativa social y a empresas de inserción",
+                      "entidad":  "Consejo de Ministros / BOE",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "BOE del 4 de diciembre de 2026; se aplica desde el 1 de enero de 2027 y el 15 % es exigible desde el 1 de enero de 2028",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "publicado",
+                                        "empleo",
+                                        "contratación reservada"
+                                    ],
+                      "resumen":  "El BOE publica el acuerdo del Consejo de Ministros del 17 de noviembre: ministerios y organismos estatales deberán reservar al menos el 15 % del presupuesto de licitación de algunos contratos (limpieza, catering, imprenta, trabajos administrativos, jardinería, servicios sociales o formación) a centros especiales de empleo de iniciativa social y a empresas de inserción. Se mide por periodos de tres años y se crea un grupo de trabajo en el que pueden participar las organizaciones de la discapacidad. El CERMI y Autismo España lo presentan como una petición histórica del movimiento.",
+                      "para_aspm":  "Dato útil si se habla con la junta o con los socios del empleo de adultos con PMS en centros especiales de empleo.",
+                      "url":  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25532",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-10"
+                  },
+                  {
+                      "id":  "i096b2c36dbe8",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "Plena inclusión publica una guía gratuita para que las familias preparen las reuniones con el centro educativo",
+                      "entidad":  "Plena inclusión España",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "9 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "familias",
+                                        "educación inclusiva",
+                                        "guía gratuita"
+                                    ],
+                      "resumen":  "La guía «Pasos para una relación eficaz. Comunicación con el centro educativo de tu hijo o hija», adaptada por la Comisión de Familias por la Inclusión, se puede descargar gratis. Propone pasos concretos para antes y durante las reuniones: escuchar al hijo o hija, preparar los temas, contar qué apoyos funcionan en casa y acordar medidas con una forma de comprobar si funcionan.",
+                      "para_aspm":  "Recurso para el servicio de información y orientación a familias, para las reuniones con el colegio.",
+                      "url":  "https://www.plenainclusion.org/noticias/como-mejorar-la-comunicacion-entre-las-familias-y-los-centros-educativos-plena-inclusion-ofrece-una-guia-con-consejos-practicos/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-10"
+                  },
+                  {
+                      "id":  "ib5ae050abf69",
+                      "seccion":  "sector",
+                      "grupo":  "asociaciones",
+                      "titulo":  "La Asociación Xia-Gibbs España lanza un álbum de 15 canciones, «eXtraordinariamente Genuinos», para dar visibilidad al síndrome",
+                      "entidad":  "Asociación Xia-Gibbs España (vía FEDER)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Noticia del 9 de diciembre de 2026; en plataformas digitales desde el 10 de diciembre",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "visibilidad",
+                                        "música",
+                                        "IA"
+                                    ],
+                      "resumen":  "La asociación de este síndrome raro presenta un álbum de quince temas para concienciar y apoyar la investigación. Letras, música y voces se han generado con inteligencia artificial bajo dirección humana.",
+                      "para_aspm":  "Ejemplo de campaña de visibilidad de bajo coste que la gerente de comunicación puede tener en cuenta para el día mundial.",
+                      "url":  "https://www.enfermedades-raras.org/actualidad/noticias/la-asociacion-xia-gibbs-espana-presenta-extraordinariamente-genuinos-un-album-para-dar-visibilidad-una-enfermedad-rara",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-10"
                   }
               ]
 };
