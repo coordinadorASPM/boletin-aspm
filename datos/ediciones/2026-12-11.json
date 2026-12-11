@@ -1,0 +1,147 @@
+[
+    {
+        "id":  "idef35ef6da75",
+        "seccion":  "investigacion",
+        "grupo":  "",
+        "titulo":  "Una terapia génica para SHANK3 mejora la conducta y la conexión cerebral en titíes (monos pequeños) con mutación de SHANK3",
+        "entidad":  "Nature",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "9 de diciembre de 2026 (publicación en línea)",
+        "importe":  null,
+        "etiquetas":  [
+                          "modelo animal",
+                          "terapia génica",
+                          "primates"
+                      ],
+        "resumen":  "Los investigadores diseñaron una versión más pequeña del gen SHANK3 que cabe en un vector viral (AAV) y se administra en una sola dosis por la sangre. En ratones redujo varias alteraciones de conducta y mejoró la comunicación entre neuronas; en titíes con mutación de SHANK3 mejoró la respuesta a lo nuevo, la interacción social, algunas tareas cognitivas y la conectividad cerebral medida por resonancia. Los autores lo presentan como un estudio exploratorio que otros equipos deben repetir; todavía no se ha probado en personas.",
+        "para_aspm":  "Es la primera vez que una terapia génica para SHANK3 muestra efecto en primates, un paso previo a los ensayos en personas: conviene explicarlo a las familias sin crear expectativas a corto plazo.",
+        "url":  "https://doi.org/10.1038/s41586-026-11397-4",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-11"
+    },
+    {
+        "id":  "i60ca60164c24",
+        "seccion":  "legislacion",
+        "grupo":  "ue",
+        "titulo":  "El Consejo de la UE aprueba conclusiones para reducir la brecha de empleo de las personas con discapacidad",
+        "entidad":  "Consejo de la Unión Europea (Consejo EPSCO)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "7 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "publicado",
+                          "empleo",
+                          "discapacidad"
+                      ],
+        "resumen":  "Los ministros de Empleo y Política Social de la UE aprobaron unas conclusiones para reducir la diferencia de empleo entre las personas con y sin discapacidad, que es mayor en las mujeres y en quienes tienen una discapacidad grave. Se medirá con el indicador del Pilar Europeo de Derechos Sociales.",
+        "para_aspm":  "Sirve de apoyo para reclamar empleo con apoyos para adultos con grandes necesidades de apoyo.",
+        "url":  "https://data.consilium.europa.eu/doc/document/ST-16913-2026-INIT/es/pdf",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-11"
+    },
+    {
+        "id":  "iecba81d091df",
+        "seccion":  "legislacion",
+        "grupo":  "espana",
+        "titulo":  "Guía oficial para que los consentimientos informados sanitarios sean comprensibles, con modelos en lectura fácil",
+        "entidad":  "Ministerio de Derechos Sociales, Consumo y Agenda 2030 y Real Patronato sobre Discapacidad (CEACOG)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "10 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "publicado",
+                          "accesibilidad cognitiva",
+                          "sanidad"
+                      ],
+        "resumen":  "La guía da pautas y una lista de comprobación a hospitales y profesionales para que la información previa y los consentimientos se entiendan, e incluye un modelo de consentimiento de sedación en lectura fácil. Nombra expresamente a las personas con discapacidad intelectual; participaron el CERMI y Fundación ONCE, la revisó Sanidad y se presentó al Consejo Interterritorial.",
+        "para_aspm":  "Se puede compartir con las familias y citar ante los hospitales cuando un consentimiento (anestesia, pruebas genéticas) no sea comprensible.",
+        "url":  "https://www.dsca.gob.es/es/comunicacion/notas-prensa/derechos-sociales-elabora-guia-que-consentimientos-informados-sanidad",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-11"
+    },
+    {
+        "id":  "i85c67c94c666",
+        "seccion":  "sector",
+        "grupo":  "autismo",
+        "titulo":  "Autismo España propone criterios mínimos comunes en todo el país para detectar y diagnosticar pronto el autismo",
+        "entidad":  "Confederación Autismo España",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "10 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "atención temprana",
+                          "incidencia política",
+                          "diagnóstico"
+                      ],
+        "resumen":  "En su II jornada sobre detección y atención temprana, Autismo España presentó dos documentos para su labor ante las administraciones; uno, con el Centro Español de Autismo, propone criterios mínimos comunes de detección y diagnóstico temprano en sanidad y educación, iguales en todas las comunidades. También anunció el proyecto IMPACTA Autismo (2027) para llevar la atención temprana al entorno de la familia.",
+        "para_aspm":  "Los documentos son gratuitos y pueden reforzar lo que pida la asociación sobre detección precoz y atención temprana.",
+        "url":  "https://autismo.org.es/actualidad/noticias/jornada-atencion-temprana/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-11"
+    },
+    {
+        "id":  "i9e6931e3dc57",
+        "seccion":  "sector",
+        "grupo":  "autismo",
+        "titulo":  "Autism-Europe y otras redes piden a los líderes de la UE no recortar el presupuesto europeo 2028-2034",
+        "entidad":  "Autism-Europe, Civil Society Europe y la red MFF Hub",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "9-10 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "incidencia política",
+                          "presupuesto"
+                      ],
+        "resumen":  "Tras una manifestación en Bruselas el 9 de diciembre, estas redes piden rechazar el recorte que proponen los países «frugales» en el presupuesto de la UE 2028-2034 e «invertir en las personas», los derechos sociales y la sociedad civil. Los jefes de Estado y de Gobierno deciden en el Consejo Europeo del 17 y 18 de diciembre.",
+        "para_aspm":  "De ese presupuesto salen fondos de los que vive el sector (FSE+, convocatorias de ERDERA): conviene seguir lo que se decida el 17 y 18 de diciembre.",
+        "url":  "https://www.autismeurope.org/blog/2026/12/10/its-time-to-invest-in-people-we-need-a-strong-eu-long-term-budget/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-11"
+    },
+    {
+        "id":  "i8761505cdacf",
+        "seccion":  "subvenciones",
+        "grupo":  "publica_ue",
+        "titulo":  "Cuerpo Europeo de Solidaridad 2027: proyectos de voluntariado y proyectos de solidaridad",
+        "entidad":  "Comisión Europea (en España la gestiona el INJUVE)",
+        "estado":  "abierta",
+        "plazo":  "2027-02-18 12:00 (hora de Bruselas); ronda opcional el 2027-10-05",
+        "fecha":  "Convocatoria EAC/A12/2026; página oficial actualizada el 19 de noviembre de 2026",
+        "importe":  "194 millones de euros para toda la convocatoria",
+        "etiquetas":  [
+                          "voluntariado",
+                          "jóvenes"
+                      ],
+        "resumen":  "Financia proyectos de voluntariado de jóvenes de 18 a 30 años y proyectos de solidaridad promovidos por grupos de al menos cinco jóvenes. Las entidades nuevas pueden pedir el sello de calidad (Quality Label) hasta el 30 de septiembre de 2027.",
+        "para_aspm":  "Encaje bajo y a medio plazo: solo si la asociación quiere acoger voluntariado joven (campañas, ocio inclusivo); no financia digitalización ni el marketplace de recaudación.",
+        "url":  "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en",
+        "url_bases":  null,
+        "requisitos":  {
+                           "beneficiarios":  "Organizaciones participantes en proyectos de voluntariado; grupos de al menos cinco jóvenes registrados en el portal en los proyectos de solidaridad",
+                           "requisitos_entidad":  null,
+                           "ambito_territorial":  "UE y países asociados; solicitud a la agencia nacional",
+                           "actividades_financiables":  "Voluntariado de jóvenes de 18 a 30 años (hasta 35 en ayuda humanitaria) y proyectos de solidaridad",
+                           "gastos_subvencionables":  null,
+                           "importe_max":  null,
+                           "cofinanciacion":  null,
+                           "criterios_valoracion":  null,
+                           "documentacion":  null,
+                           "formulario":  [
+                                              "Formulario electrónico de la agencia nacional (ESC30-SOL para proyectos de solidaridad)"
+                                          ],
+                           "plazo_presentacion":  "18 de febrero de 2027 (12:00, hora de Bruselas); ronda opcional 5 de octubre de 2027",
+                           "forma_presentacion":  "Formulario electrónico ante la agencia nacional"
+                       },
+        "primera_edicion":  "2026-12-11"
+    }
+]
