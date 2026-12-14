@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-11 09:04",
+    "actualizado":  "2026-12-14 08:37",
     "ediciones":  [
+                      "2026-12-14",
                       "2026-12-11",
                       "2026-12-10",
                       "2026-12-09",
@@ -6909,6 +6910,50 @@ window.BOLETIN = {
                                          "forma_presentacion":  "Formulario electrónico ante la agencia nacional"
                                      },
                       "primera_edicion":  "2026-12-11"
+                  },
+                  {
+                      "id":  "ib38c950cf353",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "Manifiesto del CERMI por los 20 años de la Convención de la ONU: pide una nueva agenda política con plazos e indicadores",
+                      "entidad":  "CERMI y Fundación CERMI Mujeres",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "10 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia política",
+                                        "Convención ONU",
+                                        "nueva legislatura"
+                                    ],
+                      "resumen":  "Con motivo del Día de los Derechos Humanos y a pocos días de los 20 años de la Convención sobre los Derechos de las Personas con Discapacidad, el CERMI pide a los poderes públicos una agenda para la próxima década con compromisos concretos, plazos obligatorios, responsables e indicadores públicos. Reclama más participación de las familias y sus organizaciones y fija nueve prioridades, entre ellas educación inclusiva, autonomía personal, protección social suficiente y los riesgos de la inteligencia artificial.",
+                      "para_aspm":  "Sirve de marco para lo que el movimiento de la discapacidad pedirá al nuevo Gobierno tras el 29-N; la ASPM puede apoyarlo o citarlo en su propia incidencia.",
+                      "url":  "https://www.convenciondiscapacidad.es/2026/12/10/el-cermi-reclama-una-nueva-agenda-politica-para-garantizar-el-cumplimiento-efectivo-de-la-convencion-de-los-derechos-de-las-personas-con-discapacidad/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-14"
+                  },
+                  {
+                      "id":  "ie4e749bc48c9",
+                      "seccion":  "investigacion",
+                      "grupo":  "",
+                      "titulo":  "Dos estudios menores: la anestesia en ratones recién nacidos baja la actividad de Shank3, y SHANK3 vuelve a salir entre los genes más frecuentes en niños con trastornos del neurodesarrollo",
+                      "entidad":  "Chemico-Biological Interactions; Developmental Neuroscience",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Diciembre de 2026 (Chem Biol Interact, en línea el 10-dic; Dev Neurosci, número de diciembre)",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "estudio en ratón",
+                                        "estudio de cohorte",
+                                        "investigación básica"
+                                    ],
+                      "resumen":  "En ratones macho recién nacidos, la exposición repetida al anestésico sevoflurano dejó menos activo el gen Shank3 en una zona de la corteza (por metilación) y los ratones mostraron después problemas sociales; bloquear esa vía en el laboratorio evitó parte del efecto. Aparte, un estudio con 128 niños en China vio que añadir el análisis de deleciones y duplicaciones al exoma sube los diagnósticos al 35,9 %, y SHANK3 es uno de los genes que más se repiten.",
+                      "para_aspm":  "No cambian nada ahora para las familias; el segundo apoya pedir que el estudio genético incluya el análisis de deleciones y duplicaciones.",
+                      "url":  "https://pubmed.ncbi.nlm.nih.gov/43166854/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-14"
                   }
               ]
 };
