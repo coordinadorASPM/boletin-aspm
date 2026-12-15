@@ -1,0 +1,107 @@
+{
+    "items":  [
+                  {
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "El Pleno del Parlamento Europeo debate el informe que pide un reglamento europeo de enfermedades raras; vota el 15 de diciembre",
+                      "entidad":  "Parlamento Europeo",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Debate 14 de diciembre de 2026; votación prevista el 15 de diciembre",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "reglamento EERR",
+                                        "cribado neonatal"
+                                    ],
+                      "resumen":  "El Pleno mostró un apoyo amplio, aunque no unánime, al informe de iniciativa legislativa que pide un reglamento y un plan de acción europeo de enfermedades raras: diagnóstico en menos de un año desde la primera consulta, redes europeas de referencia integradas en los sistemas nacionales, compras conjuntas de huérfanos, apoyo a cuidadores, estándares europeos de cribado neonatal y financiación en el presupuesto 2028-2034. Organizaciones de pacientes, entre ellas Rare Diseases International, pidieron en Estrasburgo financiación y acceso común a tratamientos y ensayos. Si se aprueba, la Comisión tendrá tres meses para responder.",
+                      "para_aspm":  "Comprobar mañana el resultado de la votación y, si sale adelante, usarlo en la incidencia ante el nuevo Gobierno (diagnóstico en un año, cuidadores).",
+                      "url":  "https://diariofarma.com/2026/12/14/la-eurocamara-apoya-el-reglamento-sobre-ee-rr-y-exige-mas-esfuerzo-a-la-comision",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "legislacion",
+                      "grupo":  "espana",
+                      "titulo":  "Ley de los Medicamentos tras el 29-N: la Consejería de Sanidad de Madrid pide una reforma profunda y ve con buenos ojos la Ley de Organizaciones de Pacientes",
+                      "entidad":  "Consejería de Sanidad de la Comunidad de Madrid",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "13 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "nueva legislatura",
+                                        "Ley del Medicamento"
+                                    ],
+                      "resumen":  "En un foro informativo, la Consejería de Sanidad madrileña situó la revisión de las iniciativas legislativas del Ministerio entre las prioridades de los primeros cien días de un nuevo Gobierno. Calificó la Ley del Medicamento decaída como necesitada de una reforma a fondo (unas 400 alegaciones) y valoró de forma favorable la Ley de Organizaciones de Pacientes. Es una opinión, no un anuncio oficial del futuro Gobierno.",
+                      "para_aspm":  "Señal de que la Ley de Organizaciones de Pacientes podría retomarse con apoyo del nuevo Gobierno; conviene seguirlo con FEDER.",
+                      "url":  "https://diariofarma.com/2026/12/13/matute-defiende-el-rol-de-la-farmacia-comunitaria-y-readaptar-la-ley-del-medicamento",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "sector",
+                      "grupo":  "autismo",
+                      "titulo":  "Autism-Europe invita a las entidades a firmar una carta abierta para que el presupuesto europeo 2028-2034 no recorte el Fondo Social Europeo",
+                      "entidad":  "Autism-Europe / Coalición EUFunds4Social",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "14 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia UE",
+                                        "adhesión de entidades",
+                                        "FSE+"
+                                    ],
+                      "resumen":  "La carta, dirigida a los jefes de Estado y de Gobierno de la UE, pide proteger el Fondo Social Europeo y el FEDER regional con fondos propios, subir del 14 % al 25 % el gasto social mínimo en los planes nacionales y regionales, y financiación específica para la sociedad civil. Pueden adherirse organizaciones; no se indica plazo.",
+                      "para_aspm":  "La ASPM puede adherirse como entidad desde el enlace de la página, sin coste.",
+                      "url":  "https://www.autismeurope.org/blog/2026/12/14/call-for-endorsements-investing-in-people-and-regions-in-the-next-eu-budget/",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "investigacion",
+                      "grupo":  null,
+                      "titulo":  "En ratones Shank3, el cerebro responde al tacto de más o de menos según el estado en que esté",
+                      "entidad":  "Universidad de Florencia, LENS y Consejo Nacional de Investigación de Italia (bioRxiv)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "2026-12-11",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "preprint",
+                                        "estudio en ratón",
+                                        "sensibilidad al tacto"
+                                    ],
+                      "resumen":  "En ratones con una sola copia funcional de Shank3, como en el PMS, a los animales les costaba distinguir texturas nuevas con los bigotes. Con el ratón despierto, la corteza respondía menos al tacto; con el ratón anestesiado, respondían de más zonas que no deberían. Los autores lo proponen como posible explicación de por qué algunas personas son muy sensibles al tacto y otras casi no lo notan. Es un preprint: todavía no lo han revisado otros científicos.",
+                      "para_aspm":  "Ayuda a explicar a las familias las diferencias sensoriales al tacto, pero aún es investigación básica sin aplicación clínica.",
+                      "url":  "https://doi.org/10.64898/2026.12.10.772831",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  },
+                  {
+                      "seccion":  "phelan",
+                      "grupo":  null,
+                      "titulo":  "La asociación alemana destaca dos reportajes en prensa con familias de su comunidad",
+                      "entidad":  "Phelan-McDermid-Gesellschaft (Alemania)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "visibilidad",
+                                        "medios",
+                                        "Alemania y Austria"
+                                    ],
+                      "resumen":  "La Phelan-McDermid-Gesellschaft ha difundido dos reportajes recientes en los que familias socias cuentan su día a día con un hijo o hija con PMS: uno en un periódico regional alemán y otro en la web de la campaña solidaria austriaca Licht ins Dunkel, que les ayudó a pagar una terapia con caballos. La asociación agradece a las familias que den visibilidad al síndrome.",
+                      "para_aspm":  "Idea para la gerente de comunicación: proponer a familias socias voluntarias reportajes en prensa local, sobre todo cerca del día mundial.",
+                      "url":  "https://www.22q13.info/",
+                      "url_bases":  null,
+                      "requisitos":  null
+                  }
+              ],
+    "actualizaciones":  [
+
+                        ]
+}
