@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-15 08:45",
+    "actualizado":  "2026-12-16 08:52",
     "ediciones":  [
+                      "2026-12-16",
                       "2026-12-15",
                       "2026-12-14",
                       "2026-12-11",
@@ -4940,8 +4941,6 @@ window.BOLETIN = {
                       "grupo":  "privada",
                       "titulo":  "XXIII Premios ABC Solidario",
                       "entidad":  "Diario ABC (secretaría técnica: Fundación SERES)",
-                      "estado":  "proxima",
-                      "plazo":  null,
                       "fecha":  "Suele abrir en noviembre y cerrar a finales de enero, según la edición 2025-2026 (cerró el 29-01-2026). La web ya anuncia la XXIII edición, sin fechas.",
                       "importe":  "Referencia XXII edición: proyectos de 30.000 €, 20.000 € y 10.000 €; entidad solidaria, 10.000 €",
                       "etiquetas":  [
@@ -4951,7 +4950,6 @@ window.BOLETIN = {
                       "resumen":  "Premios estatales a proyectos y entidades sociales que mejoran la vida de personas desfavorecidas o en riesgo de exclusión, con modalidad de proyecto solidario y de entidad solidaria.",
                       "para_aspm":  "Conviene ir preparando un proyecto de apoyo a familias y vigilar la web estas semanas: si se repite el calendario, cerraría a finales de enero de 2027.",
                       "url":  "https://www.abcsolidario.com/",
-                      "url_bases":  null,
                       "requisitos":  {
                                          "beneficiarios":  "Entidades sociales (y voluntariado universitario en otra modalidad)",
                                          "requisitos_entidad":  "Por confirmar en las bases de la XXIII edición",
@@ -4968,7 +4966,10 @@ window.BOLETIN = {
                                          "plazo_presentacion":  "Por confirmar",
                                          "forma_presentacion":  "En línea"
                                      },
-                      "primera_edicion":  "2026-11-26"
+                      "primera_edicion":  "2026-11-26",
+                      "estado":  "abierta",
+                      "plazo":  "2027-01-13 (13:00)",
+                      "url_bases":  "https://www.fundacionseres.org/Paginas/ABC2026/documentos/Bases-Premio-XXIII-Edicion-ABC-Solidario.pdf"
                   },
                   {
                       "id":  "icd618f0dd50b",
@@ -7065,6 +7066,131 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-15"
+                  },
+                  {
+                      "id":  "i6d60db4db784",
+                      "seccion":  "subvenciones",
+                      "grupo":  "privada",
+                      "titulo":  "XI Premios Tecnología Humanitaria de Cruz Roja Española",
+                      "entidad":  "Cruz Roja Española",
+                      "estado":  "abierta",
+                      "plazo":  "2027-01-08 (23:59)",
+                      "fecha":  "Ganadores el 25 de enero de 2027; entrega en el Mobile World Congress / 4YFN 2027 (Barcelona)",
+                      "importe":  "Categoría general: 8.000 € brutos (primer premio) y 4.000 € brutos (segundo), más sesión con un comité de expertos y difusión",
+                      "etiquetas":  [
+                                        "premio",
+                                        "transformación digital",
+                                        "accesibilidad"
+                                    ],
+                      "resumen":  "Premia proyectos que usan la tecnología para responder a necesidades sociales, sanitarias o humanitarias de personas vulnerables (accesibilidad e inclusión, salud digital, cuidados, IA con fines sociales). Admite proyectos en idea, prototipo o en funcionamiento, y pueden presentarse entidades del tercer sector.",
+                      "para_aspm":  "No encaja con el marketplace de recaudación; solo compensa si la ASPM tiene o planea una herramienta digital para familias (comunicación accesible, orientación). La carga es ligera: dos vídeos cortos y un formulario.",
+                      "url":  "https://www2.cruzroja.es/premios-tecnologia-humanitaria",
+                      "url_bases":  "https://www2.cruzroja.es/documents/5640665/373758376/2026-27+Premios+Tecnolog%C3%ADa+Humanitaria+-+XI+Edici%C3%B3n+-+Bases.pdf/a567a6aa-a71a-0ac6-c854-645f16654edc?t=1789558524886",
+                      "requisitos":  {
+                                         "beneficiarios":  "Personas físicas mayores de edad, startups, empresas, universidades, centros de investigación, entidades del tercer sector, centros educativos y otras entidades legalmente constituidas, nacionales o internacionales (categoría general).",
+                                         "requisitos_entidad":  "Si es persona jurídica, estar al corriente de obligaciones fiscales, laborales y con la Seguridad Social; tener los derechos sobre la propuesta.",
+                                         "ambito_territorial":  "Nacional e internacional",
+                                         "actividades_financiables":  "Productos, servicios, plataformas, aplicaciones o metodologías tecnológicas para personas o colectivos vulnerables: IA con fines sociales, accesibilidad e inclusión, salud digital, teleasistencia y cuidados, envejecimiento activo, soledad no deseada, emergencias, inclusión educativa, social y laboral.",
+                                         "gastos_subvencionables":  null,
+                                         "importe_max":  "8.000 € brutos (primer premio)",
+                                         "cofinanciacion":  null,
+                                         "criterios_valoracion":  "Impacto social o humanitario 30 %, innovación tecnológica 25 %, viabilidad y sostenibilidad 20 %, escalabilidad 15 %, calidad de la candidatura 10 %; se valoran accesibilidad universal, diseño centrado en las personas, protección de datos y ética de la IA.",
+                                         "documentacion":  "Vídeo del equipo (1-2 min); vídeo del proyecto (1-3 min: problema, solución, impacto, motivación); formulario de candidatura. Opcional: hasta dos documentos de máximo 10 páginas.",
+                                         "formulario":  [
+                                                            "Formulario oficial de candidatura en línea, enlazado desde la web del premio"
+                                                        ],
+                                         "plazo_presentacion":  "Hasta el 8 de enero de 2027 a las 23:59",
+                                         "forma_presentacion":  "En línea con el formulario oficial; documentación adicional por correo electrónico según las bases. Sin límite de proyectos por entidad."
+                                     },
+                      "primera_edicion":  "2026-12-16"
+                  },
+                  {
+                      "id":  "iaa5be81f2c59",
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "El Parlamento Europeo aprueba por amplia mayoría pedir un reglamento y un plan de acción europeos de enfermedades raras",
+                      "entidad":  "Parlamento Europeo",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "Votado el 15 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "Parlamento Europeo",
+                                        "enfermedades raras",
+                                        "en tramitación"
+                                    ],
+                      "resumen":  "El pleno aprobó la resolución por 541 votos a favor, 44 en contra y 61 abstenciones. No es todavía una ley: pide a la Comisión Europea que proponga un reglamento y un plan de acción de enfermedades raras, con diagnóstico en un año desde la primera consulta, cribado neonatal más uniforme, compra conjunta voluntaria de medicamentos huérfanos y más apoyo a las Redes Europeas de Referencia. La Comisión tiene tres meses para responder.",
+                      "para_aspm":  "Seguir la respuesta de la Comisión (hacia marzo de 2027) y usar el objetivo de diagnóstico en un año en los argumentarios de incidencia.",
+                      "url":  "https://diariofarma.com/2026/12/15/el-parlamento-europeo-avanza-en-compra-conjunta-y-reembolso-coordinado-en-ee-rr",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-16"
+                  },
+                  {
+                      "id":  "i341f4f9c8ff1",
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "La Comisión Europea busca tres representantes de organizaciones de pacientes para el comité de medicamentos huérfanos de la EMA",
+                      "entidad":  "Comisión Europea / Agencia Europea de Medicamentos (EMA)",
+                      "estado":  null,
+                      "plazo":  "2027-01-08 fin del plazo de candidaturas",
+                      "fecha":  "Publicado el 15 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "EMA",
+                                        "medicamentos huérfanos",
+                                        "convocatoria abierta"
+                                    ],
+                      "resumen":  "La Comisión Europea ha abierto la convocatoria para elegir a tres representantes de organizaciones de pacientes en el comité de medicamentos huérfanos de la EMA, con mandato de tres años desde el 1 de julio de 2027. Se pide formulario de candidatura y declaración de intereses.",
+                      "para_aspm":  "Difícil presentar candidatura propia; si interesa, apoyar una candidatura de FEDER o EURORDIS antes del 8 de enero.",
+                      "url":  "https://diariofarma.com/2026/12/15/la-comision-europea-convoca-tres-puestos-de-pacientes-en-el-comite-huerfano-de-la-ema",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-16"
+                  },
+                  {
+                      "id":  "iddb3a3ba6dc6",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "FEDER presenta aportaciones a tres consultas públicas del Gobierno: subvenciones de Sanidad 2027-2029, electrodependencia y precios de medicamentos",
+                      "entidad":  "FEDER",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "15 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia",
+                                        "consultas públicas",
+                                        "FEDER"
+                                    ],
+                      "resumen":  "FEDER ha enviado aportaciones a la consulta del Plan Estratégico de Subvenciones 2027-2029 del Ministerio de Sanidad, al proyecto de real decreto sobre electrodependencia (que crearía un registro estatal) y al de financiación y precios de los medicamentos en el Sistema Nacional de Salud.",
+                      "para_aspm":  "El Plan Estratégico de Subvenciones de Sanidad 2027-2029 marcará a qué líneas podrá optar la ASPM: conviene pedir a FEDER sus aportaciones y seguir el plan.",
+                      "url":  "https://enfermedades-raras.org/actualidad/noticias/feder-refuerza-su-participacion-en-consultas-publicas-para-contribuir-mejorar-las-politicas-que-afectan-las-personas-con-enfermedades-raras",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-16"
+                  },
+                  {
+                      "id":  "i506782ac0465",
+                      "seccion":  "sector",
+                      "grupo":  "autismo",
+                      "titulo":  "La Red de Puntos de Referencia TEA de Autismo España, que asesora a jueces, fiscales y abogados, crece hasta 25 entidades",
+                      "entidad":  "Confederación Autismo España",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "15 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "autismo",
+                                        "acceso a la justicia",
+                                        "incidencia"
+                                    ],
+                      "resumen":  "Desde 2022 la red ha hecho más de 550 asesoramientos y más de 150 intervenciones en casos concretos, y ha formado a más de 3.000 profesionales de la justicia. Reúne a 25 entidades y tiene 12 convenios, entre ellos con el Consejo General del Poder Judicial y la Fiscalía General del Estado.",
+                      "para_aspm":  "Recurso al que derivar desde el servicio de información y orientación cuando una familia tenga un procedimiento judicial (p. ej., medidas de apoyo a la capacidad jurídica).",
+                      "url":  "https://autismo.org.es/actualidad/noticias/red-puntos-referencia-tea-2026/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-16"
                   }
               ]
 };
