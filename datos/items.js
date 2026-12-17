@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-16 08:52",
+    "actualizado":  "2026-12-17 08:47",
     "ediciones":  [
+                      "2026-12-17",
                       "2026-12-16",
                       "2026-12-15",
                       "2026-12-14",
@@ -3056,9 +3057,6 @@ window.BOLETIN = {
                       "para_aspm":  "Conviene vigilar el DOGC en las próximas semanas y comprobar en las bases si la ASPM, por su actividad en Cataluña, puede presentarse; las bases de 2026 se pueden usar como referencia.",
                       "url":  "https://tramits.gencat.cat/ca/tramits/tramits-temes/Subvencions-per-al-foment-de-la-salut-i-el-suport-als-pacients-i-les-families",
                       "primera_edicion":  "2026-11-12",
-                      "url_bases":  "https://tramits.gencat.cat/web/shared/OVT/Departaments/SLT/Documents/Formularis_pdf/Text_refos_bases_reguladores_Subv_FDS_2022.pdf",
-                      "estado":  "abierta",
-                      "plazo":  "2026-12-15 (14:00 h)",
                       "requisitos":  {
                                          "beneficiarios":  "Entidades privadas sin ánimo de lucro que actúen en el ámbito de la salud, área a): fomento de la salud y apoyo a las personas enfermas, a quienes las cuidan y a su entorno familiar. Las enfermedades minoritarias y la discapacidad figuran entre las prioridades.",
                                          "requisitos_entidad":  "La actuación debe estar en el objeto social de los estatutos. Entidad constituida al menos 2 años antes de la publicación de la convocatoria e inscrita en el registro que corresponda, con medios humanos y materiales. Además: cumplir la Ley de política lingüística (art. 32 y 36), no estar en las prohibiciones del art. 13 de la Ley 38/2003, cuentas anuales hechas y depositadas (asociaciones) y estatutos adaptados.",
@@ -3082,7 +3080,10 @@ window.BOLETIN = {
                                                         ],
                                          "plazo_presentacion":  "Del 24-11-2026 al 15-12-2026 a las 14:00 h",
                                          "forma_presentacion":  "Solo en línea, con certificado digital de persona jurídica o de representante, por el trámite SAL003SOLC en ovt.gencat.cat. Convocatoria: Resolución SLT/4316/2026, de 18 de noviembre, publicada el 23-11-2026 en el DOGC (https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1059807)"
-                                     }
+                                     },
+                      "estado":  "cerrada",
+                      "plazo":  "2026-12-15 (14:00; plazo de 15 días hábiles desde el 24-11-2026, ya fuera de plazo)",
+                      "url_bases":  "https://portaldogc.gencat.cat/utilsEADOP/PDF/8673/1908012.pdf"
                   },
                   {
                       "id":  "ie23fb59b532c",
@@ -7191,6 +7192,226 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-16"
+                  },
+                  {
+                      "id":  "ic1c67aca3b13",
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "El Consejo de la UE aprueba definitivamente la Ley de Medicamentos Críticos; solo falta publicarla en el Diario Oficial",
+                      "entidad":  "Consejo de la Unión Europea",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "11 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "medicamentos",
+                                        "escasez"
+                                    ],
+                      "resumen":  "Los países de la UE dieron el 11 de diciembre el visto bueno final al reglamento contra la escasez de medicamentos críticos, que el Parlamento Europeo ya había aprobado el 25 de noviembre. Obliga a que las compras públicas tengan en cuenta la seguridad del suministro y no solo el precio, y fomenta la producción en Europa. Entrará en vigor cuando se publique en el Diario Oficial de la UE.",
+                      "para_aspm":  "Cierra la tramitación de una norma que puede ayudar a evitar faltas de fármacos de uso habitual en el PMS, como los antiepilépticos.",
+                      "url":  "https://es.euronews.com/2026/12/11/la-ue-aprueba-la-ley-de-medicamentos-criticos-para-evitar-nuevas-escaseces",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "iea98a04d01d2",
+                      "seccion":  "legislacion",
+                      "grupo":  "ue",
+                      "titulo":  "Reforma farmacéutica europea: la Comisión y los países empiezan a preparar cómo obligar a los laboratorios a comercializar sus medicamentos",
+                      "entidad":  "Comisión Europea y Comité Farmacéutico de la UE",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "14 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "en tramitación",
+                                        "medicamentos huérfanos",
+                                        "acceso"
+                                    ],
+                      "resumen":  "La Comisión y los Estados miembros han empezado a preparar cómo aplicar el artículo 59 de la nueva directiva farmacéutica, que permite a un país pedir a un laboratorio que comercialice allí su medicamento. Si a los tres años no lo ha hecho, pierde en ese país la protección comercial; en los huérfanos, además, puede perder la prórroga de exclusividad. Se aplicará en general desde el 24 de diciembre de 2028.",
+                      "para_aspm":  "Es una herramienta para que los futuros tratamientos huérfanos lleguen también a España; conviene seguir cómo la aplica Sanidad.",
+                      "url":  "https://diariofarma.com/2026/12/14/la-ue-empieza-a-definir-como-exigir-a-la-industria-que-comercialice-sus-medicamentos",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "i9eb7281b0b2a",
+                      "seccion":  "legislacion",
+                      "grupo":  "espana",
+                      "titulo":  "RDL 46/2026: pensiones no contributivas y asignaciones por hijo a cargo con discapacidad para 2027",
+                      "entidad":  "Gobierno de España (BOE)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "BOE de 16 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "publicado",
+                                        "prestaciones",
+                                        "discapacidad"
+                                    ],
+                      "resumen":  "El Real Decreto-ley 46/2026, de 15 de diciembre, sube las pensiones un 3,5 % en 2027 y fija la pensión no contributiva de invalidez en 10.045 € al año. La asignación por hijo a cargo con discapacidad queda en 1.000 € al año para menores con un 33 % o más, 6.171,60 € para mayores de edad con un 65 % o más y 9.255,60 € si tienen un 75 % y necesitan la ayuda de otra persona. Efectos económicos desde el 1 de enero de 2027.",
+                      "para_aspm":  "Son las cuantías de 2027 que interesan a muchas familias socias; útil para el servicio de información y orientación.",
+                      "url":  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "i9b791e669c70",
+                      "seccion":  "legislacion",
+                      "grupo":  "autonomica",
+                      "titulo":  "Castilla-La Mancha: la Ley 8/2026 sube un 20 % las prestaciones económicas de dependencia desde el 1 de enero",
+                      "entidad":  "Junta de Comunidades de Castilla-La Mancha (DOCM y BOE)",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "BOE de 12 de diciembre de 2026 (DOCM de 24 de noviembre)",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "publicado",
+                                        "dependencia",
+                                        "Castilla-La Mancha"
+                                    ],
+                      "resumen":  "La Ley 8/2026, de medidas urgentes en dependencia, sube un 20 % los importes de las prestaciones económicas de los grados I, II y III, también de oficio en las ya reconocidas y en los expedientes pendientes. Fija costes de referencia (por ejemplo, 780 € al mes en centros de día de discapacidad) y sube los precios del concierto social. Entra en vigor el 1 de enero de 2027.",
+                      "para_aspm":  "Interesa a las familias socias de Castilla-La Mancha con grado de dependencia reconocido.",
+                      "url":  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "i3cfcff03bd76",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "El CERMI hace balance de 20 años de la Convención de la ONU en España: muchas leyes nuevas y deudas pendientes en educación inclusiva, empleo y accesibilidad",
+                      "entidad":  "CERMI",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "15 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia política",
+                                        "derechos",
+                                        "Convención ONU"
+                                    ],
+                      "resumen":  "El CERMI presentó un informe extraordinario sobre los derechos de las personas con discapacidad en España entre 2006 y 2026. Repasa lo conseguido (derecho al voto, Ley 8/2021 de capacidad jurídica, accesibilidad cognitiva, reforma del artículo 49 de la Constitución) y pide que las leyes se conviertan en apoyos reales y que se acaben las diferencias entre comunidades autónomas.",
+                      "para_aspm":  "Sirve de argumentario actualizado para pedir apoyos a las administraciones y para la memoria anual.",
+                      "url":  "https://sid-inico.usal.es/noticias/el-cermi-presenta-el-balance-de-20-anos-de-la-convencion-de-la-onu-en-espana/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "i87144fb2d495",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "Estudio de Fundación ONCE y Fundación Social: más de la mitad de los jóvenes con discapacidad sufre soledad no deseada",
+                      "entidad":  "Fundación ONCE / Fundación Social",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "16 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "estudio",
+                                        "soledad no deseada",
+                                        "juventud"
+                                    ],
+                      "resumen":  "El estudio dice que el 54,2 % de los jóvenes con discapacidad sufre soledad no deseada, frente al 25,5 % de las personas de 16 a 29 años en general. Recomienda crear espacios para que los jóvenes se relacionen, sobre todo en municipios pequeños, con la participación de administraciones y entidades.",
+                      "para_aspm":  "Dato útil para justificar actividades de ocio y encuentro entre familias y jóvenes en proyectos y subvenciones.",
+                      "url":  "https://sid-inico.usal.es/noticias/el-542-de-los-jovenes-con-discapacidad-sufre-soledad-no-deseada/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "idc00653839bd",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "FEDER lanza «Enciende una Navidad Rara»: cada donación enciende una luz en un pueblo navideño virtual",
+                      "entidad":  "FEDER",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "10 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "campaña solidaria",
+                                        "Navidad",
+                                        "captación de fondos"
+                                    ],
+                      "resumen":  "Campaña de Navidad contada como un cuento: quien dona elige la cantidad y deja un alias y un mensaje (o dona de forma anónima), y su aportación enciende una luz en un pueblo ilustrado que se actualiza cada semana. Los fondos van a orientación, apoyo psicológico, terapias, productos de apoyo e investigación.",
+                      "para_aspm":  "Idea de campaña de Navidad que se puede copiar: hace visible cada donación sin importar la cantidad y se prepara con poco presupuesto.",
+                      "url":  "https://www.enfermedades-raras.org/actualidad/noticias/enciende-una-navidad-rara-en-esta-historia-tu-luz-tambien-cuenta",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "ia99dd25e63fd",
+                      "seccion":  "sector",
+                      "grupo":  "asociaciones",
+                      "titulo":  "La Fundación Anemia de Fanconi vende su calendario solidario 2027 con fotos aportadas por las familias",
+                      "entidad":  "Fundación Anemia de Fanconi",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "14 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "campaña solidaria",
+                                        "merchandising",
+                                        "captación de fondos"
+                                    ],
+                      "resumen":  "El calendario de 2027 se ha hecho con fotografías de pacientes y familias en los lugares donde se sienten felices. Cuesta 12 € el de pared y 8 € el de mesa; se paga por transferencia o Bizum y se pide por correo. Lo recaudado va a investigación y a mejorar la calidad de vida de las personas afectadas.",
+                      "para_aspm":  "Formato de recaudación sencillo y que implica a los socios, que podría sumarse al merchandising de la asociación.",
+                      "url":  "https://www.enfermedades-raras.org/movimiento-asociativo/actualidad-asociativa/la-fundacion-anemia-de-fanconi-lanza-su-calendario-solidario-de-2027-para-apoyar-la-investigacion-y-mejorar-la-calidad-de-vida-de-las-personas-afectadas",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "iba60d8fdc286",
+                      "seccion":  "sector",
+                      "grupo":  "federaciones",
+                      "titulo":  "La Plataforma del Tercer Sector publica una guía gratuita sobre obligaciones laborales de las entidades sociales",
+                      "entidad":  "Plataforma del Tercer Sector",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "10 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "guía",
+                                        "gestión laboral",
+                                        "entidades sociales"
+                                    ],
+                      "resumen":  "La guía «Claves y retos laborales en las entidades del Tercer Sector», hecha con Fundación Pro Bono España y financiada por Fundación «la Caixa», da recomendaciones prácticas sobre contratación, convenios colectivos, cumplimiento de obligaciones e inspección de trabajo. Se descarga en PDF.",
+                      "para_aspm":  "Útil para revisar contratos, convenio y obligaciones de la asociación como empleadora de un equipo pequeño.",
+                      "url":  "https://www.plataformatercersector.es/publicada-la-guia-claves-y-retos-laborales-en-las-entidades-del-tercer-sector/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
+                  },
+                  {
+                      "id":  "ib0430314227a",
+                      "seccion":  "sector",
+                      "grupo":  "autismo",
+                      "titulo":  "Autism-Europe analiza la segunda fase de la Estrategia Europea de Discapacidad y pide medidas para las personas autistas con grandes necesidades de apoyo",
+                      "entidad":  "Autism-Europe",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "16 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "incidencia política",
+                                        "Unión Europea",
+                                        "grandes necesidades de apoyo"
+                                    ],
+                      "resumen":  "Autism-Europe publica su análisis de la comunicación de la Comisión Europea que amplía la Estrategia de Derechos de las Personas con Discapacidad hasta 2030 (COM(2026) 541). Valora el compromiso renovado, pero pide medidas concretas para las personas autistas, sobre todo las que necesitan apoyos elevados.",
+                      "para_aspm":  "Encaja con el perfil del Phelan-McDermid (autismo con grandes necesidades de apoyo) y sirve para alinear el discurso de incidencia con Autismo España.",
+                      "url":  "https://www.autismeurope.org/blog/2026/12/16/autism-europes-analysis-of-the-communication-enhancing-the-strategy-for-the-rights-of-persons-with-disabilities-up-to-2030-com2026-541-final/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-17"
                   }
               ]
 };
