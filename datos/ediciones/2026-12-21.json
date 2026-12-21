@@ -1,0 +1,90 @@
+[
+    {
+        "id":  "i4d4a99af630f",
+        "seccion":  "subvenciones",
+        "grupo":  "publica_autonomica",
+        "titulo":  "Drets Socials 2027 (Cataluña): bases nuevas para las subvenciones a entidades de políticas sociales; la convocatoria está por salir",
+        "entidad":  "Generalitat de Catalunya, Departament de Drets Socials i Inclusió",
+        "estado":  "proxima",
+        "plazo":  null,
+        "fecha":  "Bases publicadas en el DOGC del 17-dic-2026. La convocatoria de 2027 aún no se ha publicado (la de 2026 salió en el DOGC del 12-mar-2026, con 20 días hábiles de plazo).",
+        "importe":  "Por confirmar",
+        "etiquetas":  [
+                          "Cataluña",
+                          "tercer sector",
+                          "discapacidad"
+                      ],
+        "resumen":  "El Departament ha aprobado dos órdenes de bases, publicadas en el DOGC del 17-dic-2026: la Orden DSI/255/2026, para las líneas que se justifican por módulos, y la Orden DSI/254/2026, para inversiones en servicios de inclusión, discapacidad, dependencia e infancia. Las dos sustituyen a la Orden DSO/283/2023, que regía hasta ahora la convocatoria ordinaria. Los plazos y los importes irán en la convocatoria de 2027.",
+        "para_aspm":  "Conviene leer las bases nuevas antes de que salga la convocatoria (por la de 2026, sería hacia marzo) para ver qué líneas encajan con la actividad de la ASPM en Cataluña y si piden sede allí.",
+        "url":  "https://laadministracionaldia.inap.es/noticia.asp?id=1272139",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-21"
+    },
+    {
+        "id":  "ie161f7646183",
+        "seccion":  "subvenciones",
+        "grupo":  "privada",
+        "titulo":  "DigitalizaciONG 2027: diagnóstico, plan y mentorías de transformación digital para entidades (prevista)",
+        "entidad":  "Fundación Esplai",
+        "estado":  "proxima",
+        "plazo":  null,
+        "fecha":  "Suele abrir en febrero, según la edición 2026 (presentada el 26 de febrero); la de 2027 está anunciada, pero sin fechas a 21-dic-2026",
+        "importe":  "No es dinero: programa gratuito de acompañamiento",
+        "etiquetas":  [
+                          "transformación digital",
+                          "tercer sector",
+                          "gratuito"
+                      ],
+        "resumen":  "Fundación Esplai ha anunciado una nueva edición de DigitalizaciONG en 2027. Es un programa gratuito en cuatro fases: diagnóstico de madurez digital, ayuda para elegir herramientas, plan estratégico de transformación digital y mentorías personalizadas. Se entra rellenando un autodiagnóstico, y después se seleccionan las entidades que pasan a las fases siguientes. Lo financia el IRPF (Ministerio de Derechos Sociales y Comunidad de Madrid).",
+        "para_aspm":  "Encaja con el marketplace de recaudación: el plan y las mentorías ayudan a ordenar la tienda solidaria, las donaciones en línea y el merchandising. Conviene rellenar el autodiagnóstico en cuanto se abra.",
+        "url":  "https://fundacionesplai.org/blog/3sector/digitalizaciong-mentorias-para-la-transformacion-digital/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-21"
+    },
+    {
+        "id":  "i72fe7272fe22",
+        "seccion":  "sector",
+        "grupo":  "federaciones",
+        "titulo":  "El CERMI aprueba su Plan de Acción 2026-2031 para las personas con discapacidad con grandes necesidades de apoyo",
+        "entidad":  "CERMI",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "16 de diciembre de 2026",
+        "importe":  null,
+        "etiquetas":  [
+                          "grandes necesidades de apoyo",
+                          "incidencia",
+                          "plan 2026-2031"
+                      ],
+        "resumen":  "El CERMI ha publicado el plan que guiará al movimiento de la discapacidad hasta 2031 para las personas que necesitan apoyos intensos y continuados. Tiene varios ejes, entre ellos asistencia personal, cuidados, educación inclusiva, vida en la comunidad, accesibilidad y participación. Su objetivo es que las leyes ya aprobadas se noten en el día a día.",
+        "para_aspm":  "Describe a muchas personas con síndrome de Phelan-McDermid: sirve para citarlo como marco en proyectos y en incidencia.",
+        "url":  "https://www.convenciondiscapacidad.es/2026/12/16/el-cermi-aprueba-su-plan-de-accion-2026-2031-para-impulsar-la-inclusion-y-los-derechos-de-las-personas-con-discapacidad-con-grandes-necesidades-de-apoyo/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-21"
+    },
+    {
+        "id":  "i953c7094c1ab",
+        "seccion":  "sociedades",
+        "grupo":  "",
+        "titulo":  "La AEGH anuncia su XVII Jornada de Actualización en Genética Humana: 7 de mayo de 2027 en Bilbao, sobre la metilación del ADN en el diagnóstico genético",
+        "entidad":  "Asociación Española de Genética Humana (AEGH)",
+        "estado":  null,
+        "plazo":  null,
+        "fecha":  "7 de mayo de 2027, en Bilbao (anuncio del 16-dic-2026)",
+        "importe":  null,
+        "etiquetas":  [
+                          "genética",
+                          "formación",
+                          "AEGH"
+                      ],
+        "resumen":  "La AEGH dedica su jornada anual de actualización al papel de la metilación del ADN en el diagnóstico genético. La metilación es un tipo de marca química del ADN que ayuda a confirmar algunos diagnósticos. El programa y la inscripción están en la zona de socios.",
+        "para_aspm":  "Puede servir para contactar con genetistas clínicos; conviene preguntar a la AEGH si admite asociaciones de pacientes o si habrá formato en línea.",
+        "url":  "https://aegh.org/xvii-jornada-de-actualizacion-en-genetica-humana-7-de-mayo-de-2027-bilbao/",
+        "url_bases":  null,
+        "requisitos":  null,
+        "primera_edicion":  "2026-12-21"
+    }
+]
