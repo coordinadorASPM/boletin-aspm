@@ -1,6 +1,7 @@
 window.BOLETIN = {
-    "actualizado":  "2026-12-21 08:42",
+    "actualizado":  "2026-12-22 09:13",
     "ediciones":  [
+                      "2026-12-22",
                       "2026-12-21",
                       "2026-12-20",
                       "2026-12-19",
@@ -2981,8 +2982,6 @@ window.BOLETIN = {
                       "grupo":  "privada",
                       "titulo":  "XVIII Premios Nacionales ATADES (calidad de vida y comunicación)",
                       "entidad":  "ATADES (Asociación Tutelar Asistencial de Discapacitados Intelectuales de Aragón)",
-                      "estado":  "abierta",
-                      "plazo":  "2026-12-21 (23:59, hora peninsular)",
                       "fecha":  "Convocatoria difundida el 30 de septiembre de 2026; entrega en el segundo semestre de 2027 en Zaragoza",
                       "importe":  "5.000 € más galardón en la categoría de calidad de vida; la categoría de comunicación solo da galardón y diploma",
                       "etiquetas":  [
@@ -3008,7 +3007,9 @@ window.BOLETIN = {
                                          "plazo_presentacion":  "Hasta el 21 de diciembre de 2026 a las 23:59 (ATADES puede cambiar la fecha)",
                                          "forma_presentacion":  "Formulario web de cada categoría y envío de la documentación a la dirección de correo que indican las bases"
                                      },
-                      "primera_edicion":  "2026-11-12"
+                      "primera_edicion":  "2026-11-12",
+                      "estado":  "cerrada",
+                      "plazo":  "2026-12-21 (23:59, hora peninsular; ya fuera de plazo)"
                   },
                   {
                       "id":  "iebb5892972e5",
@@ -7810,6 +7811,72 @@ window.BOLETIN = {
                       "url_bases":  null,
                       "requisitos":  null,
                       "primera_edicion":  "2026-12-21"
+                  },
+                  {
+                      "id":  "id4dca77fa527",
+                      "seccion":  "legislacion",
+                      "grupo":  "espana",
+                      "titulo":  "El Gobierno aprueba el real decreto de la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento",
+                      "entidad":  "Consejo de Ministros / Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "21 de diciembre de 2026 (aprobado; pendiente de publicar en el BOE)",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "publicado",
+                                        "discapacidad",
+                                        "tarjeta europea"
+                                    ],
+                      "resumen":  "El Consejo de Ministros aprobó el 21 de diciembre el real decreto que traspone las directivas europeas 2024/2841 y 2024/2842. Podrán tener la Tarjeta Europea de Discapacidad las personas residentes con un grado de discapacidad del 33 % o más o con dependencia reconocida en cualquier grado; con ella tendrán el mismo trato preferente en transporte, ocio, cultura y deporte en cualquier país de la UE, en estancias de hasta 3 meses. La tarjeta de estacionamiento la seguirán dando los ayuntamientos, con un registro nacional, y las dos se aplicarán desde junio de 2028.",
+                      "para_aspm":  "Conviene contárselo a las familias: con el grado de discapacidad o la dependencia reconocidos podrán pedirla, aunque todavía no hay que hacer ningún trámite.",
+                      "url":  "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-aprueba-transposicion-tarjetas-europeas-discapacidad",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-22"
+                  },
+                  {
+                      "id":  "i3e59f8a8f0b8",
+                      "seccion":  "sector",
+                      "grupo":  "autismo",
+                      "titulo":  "Autismo España publica una guía para que la comunicación de las administraciones sea accesible para las personas autistas",
+                      "entidad":  "Confederación Autismo España",
+                      "estado":  null,
+                      "plazo":  null,
+                      "fecha":  "21 de diciembre de 2026",
+                      "importe":  null,
+                      "etiquetas":  [
+                                        "accesibilidad cognitiva",
+                                        "guía gratuita",
+                                        "incidencia"
+                                    ],
+                      "resumen":  "Es una guía breve y gratuita con recomendaciones para que la comunicación externa de las administraciones públicas sea accesible a nivel cognitivo para las personas autistas. Da pautas para textos, formatos audiovisuales y canales digitales.",
+                      "para_aspm":  "Sirve para revisar los materiales y la web de la asociación y para apoyar peticiones de accesibilidad ante las administraciones.",
+                      "url":  "https://autismo.org.es/actualidad/noticias/comunicacion-institucional-accesible/",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-22"
+                  },
+                  {
+                      "id":  "i8e0928444606",
+                      "seccion":  "subvenciones",
+                      "grupo":  "publica_estatal",
+                      "titulo":  "Premios Nacionales de Discapacidad Reina Letizia 2027 (previstos; sin dotación económica)",
+                      "entidad":  "Real Patronato sobre Discapacidad",
+                      "estado":  "proxima",
+                      "plazo":  null,
+                      "fecha":  "Suele abrir a finales de enero o principios de febrero, según la edición 2026 (resolución del 22-ene-2026, BOE del 03-feb-2026, cierre el 23-feb-2026, 20 días naturales)",
+                      "importe":  "Sin dotación económica: diploma y placa",
+                      "etiquetas":  [
+                                        "premios",
+                                        "discapacidad",
+                                        "reconocimiento"
+                                    ],
+                      "resumen":  "El Real Patronato sobre Discapacidad convoca cada año estos premios estatales, que reconocen a personas, entidades y administraciones por su trabajo a favor de las personas con discapacidad. No dan dinero, pero dan visibilidad. La convocatoria de 2027 aún no se ha publicado.",
+                      "para_aspm":  "Solo si interesa la visibilidad: el plazo suele ser corto (20 días naturales), así que convendría tener preparada una memoria breve de la trayectoria y los proyectos de la ASPM.",
+                      "url":  "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2542",
+                      "url_bases":  null,
+                      "requisitos":  null,
+                      "primera_edicion":  "2026-12-22"
                   }
               ]
 };
